@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6486,
+      "chars": 6333,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5491,
+      "chars": 5405,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8573,
+      "chars": 8362,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6661,
-      "preview": "[RSS · 20 items] Exposition Nathalie Palacin | Tue, 24 Nov 2026 | https://34.agendaculturel.fr/expos"
+      "chars": 6675,
+      "preview": "[RSS · 20 items] Ce(ux) qui manque(nt) | Sat, 28 Nov 2026 | https://34.agendaculturel.fr/theatre/lat"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6530,
+      "chars": 6682,
       "preview": "[RSS · 20 items] À fleur de regard | Tue, 24 Nov 2026 | https://30.agendaculturel.fr/exposition/sauv"
     },
     {
@@ -45,24 +45,24 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6795,
-      "preview": "[RSS · 20 items] Malices et simulacres | Fri, 27 Nov 2026 | https://13.agendaculturel.fr/exposition/"
+      "chars": 6984,
+      "preview": "[RSS · 20 items] Malices et simulacres | Sat, 28 Nov 2026 | https://13.agendaculturel.fr/exposition/"
     },
     {
       "name": "Montpellier Events",
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 898,
+      "chars": 873,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
       "name": "IciSète",
       "url": "https://icisete.fr/",
-      "method": "RSS",
-      "items": 5,
-      "chars": 1977,
-      "preview": "[RSS · 5 items] Premier marché artisanal de Noël à Sète : 70 exposants les 28 et 29 novembre | Thu, "
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -85,15 +85,15 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 591,
-      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... transféré au V St"
+      "chars": 566,
+      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... REPORTÉ le 30/01/"
     },
     {
       "name": "Victoire 2 Saint-Jean-de-Védas",
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 1881,
+      "chars": 1952,
       "preview": "Victoire 2 – Salle de concert et studios à Montpellier Passi + Tanis : le concert du samedi 31 octob"
     },
     {
@@ -155,10 +155,10 @@
     {
       "name": "Théâtre de Nîmes",
       "url": "https://theatredenimes.com/programme/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 1732,
-      "preview": "[RSS · 10 items] Dimitri Chamblas & Boris Charmatz | Thu, 04 Jun 2026 | https://theatredenimes.com/s"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "Le Silo Marseille",
@@ -173,7 +173,7 @@
       "url": "https://dome.marseille.fr/programmation",
       "method": "texte",
       "items": 0,
-      "chars": 204,
+      "chars": 226,
       "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal GOLDMEN : Conce"
     },
     {
@@ -203,17 +203,17 @@
     {
       "name": "Scène de Bayssan Béziers",
       "url": "https://scene-de-bayssan.herault.fr/1090-programmation.htm",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 19,
-      "preview": "[Timeout après 10s]"
+      "chars": 1861,
+      "preview": "Programme culturel | Scène de Bayssan - Site de la Scène de Bayssan Découvrez les sites et organisme"
     },
     {
       "name": "JDS Humour Montpellier",
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8162,
+      "chars": 8167,
       "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
     },
     {
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8077,
+      "chars": 8063,
       "preview": "[JSON-LD · 25 événements] Jérémy Charbonnel - Seul Tout - Tournée | 2026-12-12 | Vergeze Espace, Ver"
     },
     {
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2895,
-      "preview": "[RSS · 10 items] GOSPEL POUR 100 VOIX | Fri, 27 Nov 2026 | https://adamconcerts.com/gospel-pour-100-"
+      "chars": 2914,
+      "preview": "[RSS · 10 items] BIGFLO & OLI | Sat, 28 Nov 2026 | https://adamconcerts.com/bigflo-oli-10-66642/ | T"
     },
     {
       "name": "Marseille Comedy Club",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8633,
+      "chars": 9365,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,27 +365,27 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 4237,
+      "chars": 4400,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
       "name": "Arènes de Béziers Feria 2026",
       "url": "https://www.arenes-beziers.com/ferias-2026/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 2013,
-      "preview": "[RSS · 10 items] Avant dernier Toro piscine de la saison ! | Wed, 19 Aug 2026 | https://www.arenes-b"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     }
   ],
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 14,
+    "sources_rss": 11,
     "sources_jsonld": 4,
-    "sources_text": 27,
-    "sources_erreur": 2,
-    "total_items_structured": 204,
-    "total_chars": 167868
+    "sources_text": 31,
+    "sources_erreur": 1,
+    "total_items_structured": 179,
+    "total_chars": 165135
   },
-  "timestamp": "2026-11-27T16:04:37Z"
+  "timestamp": "2026-11-28T14:59:18Z"
 }

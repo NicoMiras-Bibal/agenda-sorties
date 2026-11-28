@@ -1,33 +1,33 @@
-[generate.py] 2026-11-27
+[generate.py] 2026-11-28
 Lecture agenda-config.md...
   29 événements manuels
 /home/runner/work/agenda-sorties/agenda-sorties/generate.py:346: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   ts = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 Scraping des sources...
   [1/47] Scraping : JDS Montpellier
-    → texte, 6486 chars
+    → texte, 6333 chars
   [2/47] Scraping : JDS Nîmes
-    → texte, 5491 chars
+    → texte, 5405 chars
   [3/47] Scraping : JDS Marseille
-    → texte, 8573 chars
+    → texte, 8362 chars
   [4/47] Scraping : Agenda Culturel 34 Montpellier
-    → RSS, 6661 chars, 20 items
+    → RSS, 6675 chars, 20 items
   [5/47] Scraping : Agenda Culturel 30 Nîmes
-    → RSS, 6530 chars, 20 items
+    → RSS, 6682 chars, 20 items
   [6/47] Scraping : Agenda Culturel 13 Marseille
-    → RSS, 6795 chars, 20 items
+    → RSS, 6984 chars, 20 items
   [7/47] Scraping : Montpellier Events
-    → texte, 898 chars
+    → texte, 873 chars
   [8/47] Scraping : IciSète
-    → RSS, 1977 chars, 5 items
+    → texte, 98 chars
   [9/47] Scraping : EscapadesLR Hérault
     → JSON-LD, 25 chars, 1 items
   [10/47] Scraping : Zénith Sud Montpellier
     → texte, 164 chars
   [11/47] Scraping : Le Corum Montpellier
-    → texte, 591 chars
+    → texte, 566 chars
   [12/47] Scraping : Victoire 2 Saint-Jean-de-Védas
-    → texte, 1881 chars
+    → texte, 1952 chars
   [13/47] Scraping : Théâtre Jean Vilar Montpellier
     → texte, 3751 chars
   [14/47] Scraping : Opéra Comédie Montpellier
@@ -43,11 +43,11 @@ Scraping des sources...
   [19/47] Scraping : Festival de Nîmes
     → texte, 36 chars
   [20/47] Scraping : Théâtre de Nîmes
-    → RSS, 1732 chars, 10 items
+    → texte, 98 chars
   [21/47] Scraping : Le Silo Marseille
     → texte, 5874 chars
   [22/47] Scraping : Le Dôme Marseille
-    → texte, 204 chars
+    → texte, 226 chars
   [23/47] Scraping : La Friche Belle de Mai
     → RSS, 3163 chars, 10 items
   [24/47] Scraping : Le Moulin Marseille
@@ -55,15 +55,15 @@ Scraping des sources...
   [25/47] Scraping : Théâtre de la Mer Sète
     → texte, 679 chars
   [26/47] Scraping : Scène de Bayssan Béziers
-    → erreur, 19 chars
+    → texte, 1861 chars
   [27/47] Scraping : JDS Humour Montpellier
-    → JSON-LD, 8162 chars, 25 items
+    → JSON-LD, 8167 chars, 25 items
   [28/47] Scraping : JDS Humour Nîmes
-    → JSON-LD, 8077 chars, 25 items
+    → JSON-LD, 8063 chars, 25 items
   [29/47] Scraping : Fnac Humour Montpellier
     → erreur, 19 chars
   [30/47] Scraping : Adam Concerts Humour
-    → RSS, 2895 chars, 10 items
+    → RSS, 2914 chars, 10 items
   [31/47] Scraping : Marseille Comedy Club
     → RSS, 621 chars, 2 items
   [32/47] Scraping : Garage Comedy Marseille
@@ -93,13 +93,13 @@ Scraping des sources...
   [44/47] Scraping : Kidiklik Montpellier-Nîmes
     → texte, 3813 chars
   [45/47] Scraping : AlloCiné Pathé Odysseum
-    → texte, 8633 chars
+    → texte, 9365 chars
   [46/47] Scraping : AlloCiné Mégarama Saint-Gély
-    → texte, 4237 chars
+    → texte, 4400 chars
   [47/47] Scraping : Arènes de Béziers Feria 2026
-    → RSS, 2013 chars, 10 items
+    → texte, 98 chars
 Sauvegarde scrape_report.json...
-  47 sources — RSS:14 JSON-LD:4 texte:27 skip:0 erreur:2 | 204 items structurés
+  47 sources — RSS:11 JSON-LD:4 texte:31 skip:0 erreur:1 | 179 items structurés
 Recherches Gemini Search (couche 3)...
   [Gemini] gemini-2.0-flash : modèle non disponible
   [Gemini] gemini-2.0-flash-lite : modèle non disponible
@@ -136,15 +136,15 @@ Recherches Gemini Search (couche 3)...
   [Gemini 15/15] Films cinéma Pathé Odysseum
     → Erreur : ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-
   Gemini non disponible — pipeline continue avec scrape seul
-  Scrape tronqué : 171574 → 110000 chars
+  Scrape tronqué : 168841 → 110000 chars
   Contenu total Claude : 110000 chars (scrape seul)
 Conversion événements manuels...
   0 événements confirmés (agenda-config.md)
 Extraction nouveaux événements depuis le scrape + Gemini (claude-haiku-4-5)...
-  [Claude raw début] '```json\n[{"date":"2026-11-27","titre":"Marché de Noël de Montpellier","cat":"festival","lieu":"Montpellier, Hérault","note":"Promenade du Peyrou, du 27/11 au 30/12","fils":true,"stars":2,"section":"concerts","url":"https://www.jds.fr/montpellier/agenda/","gratuit":true,"groupe":""},{"date":"2026-11-'
-  121 nouveaux événements extraits depuis les sources
-  Filtre scrapés : -0 passés, -0 génériques, 0 cat. corrigées → 121 retenus
-  Total : 121 événements (0 manuels + 121 scrapés)
+  [Claude raw début] '```json\n[{"date":"2026-11-28","titre":"Haroun - Bonjour Quand Même","cat":"humour","lieu":"Le Corum, Montpellier","note":"One-man-show de l\'humoriste Haroun","fils":false,"stars":2,"section":"humour","url":"https://www.jds.fr/montpellier/spectacles/humour/haroun-bonjour-quand-meme-tournee-1268684_A"'
+  119 nouveaux événements extraits depuis les sources
+  Filtre scrapés : -0 passés, -0 génériques, 0 cat. corrigées → 119 retenus
+  Total : 119 événements (0 manuels + 119 scrapés)
 Sauvegarde events_extracted.json...
 Injection dans template2.html...
 index.html généré avec succès.
