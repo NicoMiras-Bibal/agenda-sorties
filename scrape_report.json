@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6295,
+      "chars": 6201,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5559,
+      "chars": 5637,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8331,
+      "chars": 8471,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,31 +29,31 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6740,
-      "preview": "[RSS · 20 items] Marché artisanal de Noël de Sète | Sat, 28 Nov 2026 | https://34.agendaculturel.fr/"
+      "chars": 6947,
+      "preview": "[RSS · 20 items] Un petit meurtre sans conséquence | Mon, 30 Nov 2026 | https://34.agendaculturel.fr"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6657,
-      "preview": "[RSS · 20 items] 24 Heures de la vie d’une femme de Stefan Zweig | Sun, 29 Nov 2026 | https://30.age"
+      "chars": 6582,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Villeneuve-lès-Avignon | Mon, 30 Nov 2026 | https://30.agendac"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6987,
-      "preview": "[RSS · 20 items] Malices et simulacres | Sat, 28 Nov 2026 | https://13.agendaculturel.fr/exposition/"
+      "chars": 6912,
+      "preview": "[RSS · 20 items] Chimera de Marie de Villepin | Tue, 24 Nov 2026 | https://13.agendaculturel.fr/expo"
     },
     {
       "name": "Montpellier Events",
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 817,
+      "chars": 789,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1965,
-      "preview": "[RSS · 5 items] Grau d’Agde : 17 000 m³ de sable sur la plage dès lundi 30 novembre | Sat, 28 Nov 20"
+      "chars": 1949,
+      "preview": "[RSS · 5 items] Grève du 1er décembre 2026 à Sète : la situation école par école | Mon, 30 Nov 2026 "
     },
     {
       "name": "EscapadesLR Hérault",
@@ -85,8 +85,8 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 510,
-      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... REPORTÉ LE 07/02/"
+      "chars": 482,
+      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... Reporté le 07/01/"
     },
     {
       "name": "Victoire 2 Saint-Jean-de-Védas",
@@ -165,7 +165,7 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5872,
+      "chars": 5760,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
@@ -181,8 +181,8 @@
       "url": "https://www.lafriche.org/temps-forts/",
       "method": "RSS",
       "items": 10,
-      "chars": 3163,
-      "preview": "[RSS · 10 items] Les structures de la Friche se mobilisent et prennent la parole | Wed, 25 Nov 2026 "
+      "chars": 3169,
+      "preview": "[RSS · 10 items] Résister au travail | Mon, 30 Nov 2026 | https://www.lafriche.org/magazine/resistez"
     },
     {
       "name": "Le Moulin Marseille",
@@ -203,10 +203,10 @@
     {
       "name": "Scène de Bayssan Béziers",
       "url": "https://scene-de-bayssan.herault.fr/1090-programmation.htm",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 1854,
-      "preview": "Programme culturel | Scène de Bayssan - Site de la Scène de Bayssan Découvrez les sites et organisme"
+      "chars": 10,
+      "preview": "[HTTP 403]"
     },
     {
       "name": "JDS Humour Montpellier",
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2914,
-      "preview": "[RSS · 10 items] BIGFLO & OLI | Sat, 28 Nov 2026 | https://adamconcerts.com/bigflo-oli-10-66642/ | T"
+      "chars": 2913,
+      "preview": "[RSS · 10 items] PAUL TAYLOR | Mon, 30 Nov 2026 | https://adamconcerts.com/paul-taylor-66616/ | Salu"
     },
     {
       "name": "Marseille Comedy Club",
@@ -341,7 +341,7 @@
       "url": "https://www.citizenkid.com/montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 4649,
+      "chars": 4340,
       "preview": "Sortie enfant Montpellier, sélection d’activités et de sorties en famille sur Montpellier avec Citiz"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3813,
+      "chars": 3923,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8761,
+      "chars": 7830,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 4134,
+      "chars": 3890,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -382,10 +382,10 @@
     "sources_skip": 0,
     "sources_rss": 14,
     "sources_jsonld": 4,
-    "sources_text": 28,
-    "sources_erreur": 1,
+    "sources_text": 27,
+    "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 169673
+    "total_chars": 166457
   },
-  "timestamp": "2026-11-29T14:59:38Z"
+  "timestamp": "2026-11-30T18:16:59Z"
 }
