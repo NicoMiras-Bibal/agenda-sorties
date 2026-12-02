@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6201,
+      "chars": 6266,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5637,
+      "chars": 5455,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8471,
+      "chars": 8520,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6947,
-      "preview": "[RSS · 20 items] Un petit meurtre sans conséquence | Mon, 30 Nov 2026 | https://34.agendaculturel.fr"
+      "chars": 6609,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Pézenas | Tue, 01 Dec 2026 | https://34.agendaculturel.fr/fest"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6582,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Villeneuve-lès-Avignon | Mon, 30 Nov 2026 | https://30.agendac"
+      "chars": 6589,
+      "preview": "[RSS · 20 items] Marché de Noël du CCAS de Nîmes | Tue, 01 Dec 2026 | https://30.agendaculturel.fr/a"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6912,
-      "preview": "[RSS · 20 items] Chimera de Marie de Villepin | Tue, 24 Nov 2026 | https://13.agendaculturel.fr/expo"
+      "chars": 6711,
+      "preview": "[RSS · 20 items] Comedy club 100 % meufs : Les Mécaniciennes | Tue, 01 Dec 2026 | https://13.agendac"
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1949,
-      "preview": "[RSS · 5 items] Grève du 1er décembre 2026 à Sète : la situation école par école | Mon, 30 Nov 2026 "
+      "chars": 1941,
+      "preview": "[RSS · 5 items] Bus gratuits à Sète les 13 et 20 décembre 2026 : Noël sans chercher à se garer | Tue"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -93,7 +93,7 @@
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 2053,
+      "chars": 2057,
       "preview": "Victoire 2 – Salle de concert et studios à Montpellier Passi + Tanis : le concert du samedi 31 octob"
     },
     {
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2913,
-      "preview": "[RSS · 10 items] PAUL TAYLOR | Mon, 30 Nov 2026 | https://adamconcerts.com/paul-taylor-66616/ | Salu"
+      "chars": 2925,
+      "preview": "[RSS · 10 items] FESTIVAL MONDIAL DE LA MAGIE | Tue, 01 Dec 2026 | https://adamconcerts.com/festival"
     },
     {
       "name": "Marseille Comedy Club",
@@ -286,7 +286,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Soirées Salsa du département 34 (Hérault) - novembre 2026 - Liste Salsa d'Olivier Soirées salsa dans"
+      "preview": "Soirées Salsa du département 34 (Hérault) - décembre 2026 - Liste Salsa d'Olivier Soirées salsa dans"
     },
     {
       "name": "Toutlemondedanse Montpellier",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 7830,
+      "chars": 7856,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3890,
+      "chars": 4235,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 166457
+    "total_chars": 166236
   },
-  "timestamp": "2026-11-30T18:16:59Z"
+  "timestamp": "2026-12-02T01:06:47Z"
 }

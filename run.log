@@ -1,25 +1,25 @@
-[generate.py] 2026-11-30
+[generate.py] 2026-12-02
 Lecture agenda-config.md...
   29 événements manuels
 /home/runner/work/agenda-sorties/agenda-sorties/generate.py:346: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   ts = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 Scraping des sources...
   [1/47] Scraping : JDS Montpellier
-    → texte, 6201 chars
+    → texte, 6266 chars
   [2/47] Scraping : JDS Nîmes
-    → texte, 5637 chars
+    → texte, 5455 chars
   [3/47] Scraping : JDS Marseille
-    → texte, 8471 chars
+    → texte, 8520 chars
   [4/47] Scraping : Agenda Culturel 34 Montpellier
-    → RSS, 6947 chars, 20 items
+    → RSS, 6609 chars, 20 items
   [5/47] Scraping : Agenda Culturel 30 Nîmes
-    → RSS, 6582 chars, 20 items
+    → RSS, 6589 chars, 20 items
   [6/47] Scraping : Agenda Culturel 13 Marseille
-    → RSS, 6912 chars, 20 items
+    → RSS, 6711 chars, 20 items
   [7/47] Scraping : Montpellier Events
     → texte, 789 chars
   [8/47] Scraping : IciSète
-    → RSS, 1949 chars, 5 items
+    → RSS, 1941 chars, 5 items
   [9/47] Scraping : EscapadesLR Hérault
     → JSON-LD, 25 chars, 1 items
   [10/47] Scraping : Zénith Sud Montpellier
@@ -27,7 +27,7 @@ Scraping des sources...
   [11/47] Scraping : Le Corum Montpellier
     → texte, 482 chars
   [12/47] Scraping : Victoire 2 Saint-Jean-de-Védas
-    → texte, 2053 chars
+    → texte, 2057 chars
   [13/47] Scraping : Théâtre Jean Vilar Montpellier
     → texte, 3635 chars
   [14/47] Scraping : Opéra Comédie Montpellier
@@ -63,7 +63,7 @@ Scraping des sources...
   [29/47] Scraping : Fnac Humour Montpellier
     → erreur, 19 chars
   [30/47] Scraping : Adam Concerts Humour
-    → RSS, 2913 chars, 10 items
+    → RSS, 2925 chars, 10 items
   [31/47] Scraping : Marseille Comedy Club
     → RSS, 621 chars, 2 items
   [32/47] Scraping : Garage Comedy Marseille
@@ -93,9 +93,9 @@ Scraping des sources...
   [44/47] Scraping : Kidiklik Montpellier-Nîmes
     → texte, 3923 chars
   [45/47] Scraping : AlloCiné Pathé Odysseum
-    → texte, 7830 chars
+    → texte, 7856 chars
   [46/47] Scraping : AlloCiné Mégarama Saint-Gély
-    → texte, 3890 chars
+    → texte, 4235 chars
   [47/47] Scraping : Arènes de Béziers Feria 2026
     → RSS, 2013 chars, 10 items
 Sauvegarde scrape_report.json...
@@ -136,15 +136,15 @@ Recherches Gemini Search (couche 3)...
   [Gemini 15/15] Films cinéma Pathé Odysseum
     → Erreur : ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-
   Gemini non disponible — pipeline continue avec scrape seul
-  Scrape tronqué : 170163 → 110000 chars
+  Scrape tronqué : 169942 → 110000 chars
   Contenu total Claude : 110000 chars (scrape seul)
 Conversion événements manuels...
   0 événements confirmés (agenda-config.md)
 Extraction nouveaux événements depuis le scrape + Gemini (claude-haiku-4-5)...
-  [Claude raw début] '```json\n[{"date":"2026-11-27","titre":"Un petit meurtre sans conséquence","cat":"theatre","lieu":"Saint-Just, Montpellier","note":"Comédie de boulevard","fils":false,"stars":1,"section":"expos","url":"https://34.agendaculturel.fr/theatre/saint-just/un-petit-meurtre-sans-consequence.html","gratuit":f'
-  179 nouveaux événements extraits depuis les sources
-  Filtre scrapés : -33 passés, -0 génériques, 0 cat. corrigées → 146 retenus
-  Total : 146 événements (0 manuels + 146 scrapés)
+  [Claude raw début] '```json\n[{"date":"2026-12-03","titre":"Muse - The Wow! Signal Europa Tour","cat":"concert","lieu":"Pérols, Montpellier","note":"Sud de France Arena","fils":false,"stars":3,"section":"concerts","url":"https://www.jds.fr/montpellier/agenda/","gratuit":false,"groupe":""},{"date":"2026-12-04","titre":"M'
+  87 nouveaux événements extraits depuis les sources
+  Filtre scrapés : -0 passés, -0 génériques, 0 cat. corrigées → 87 retenus
+  Total : 87 événements (0 manuels + 87 scrapés)
 Sauvegarde events_extracted.json...
 Injection dans template2.html...
 index.html généré avec succès.
