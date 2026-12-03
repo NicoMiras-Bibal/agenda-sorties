@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6266,
+      "chars": 6261,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5455,
+      "chars": 5473,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8520,
+      "chars": 8995,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6609,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Pézenas | Tue, 01 Dec 2026 | https://34.agendaculturel.fr/fest"
+      "chars": 6632,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Pézenas | Wed, 02 Dec 2026 | https://34.agendaculturel.fr/fest"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6589,
-      "preview": "[RSS · 20 items] Marché de Noël du CCAS de Nîmes | Tue, 01 Dec 2026 | https://30.agendaculturel.fr/a"
+      "chars": 6454,
+      "preview": "[RSS · 20 items] Marché de Noël du CCAS de Nîmes | Thu, 03 Dec 2026 | https://30.agendaculturel.fr/a"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6711,
-      "preview": "[RSS · 20 items] Comedy club 100 % meufs : Les Mécaniciennes | Tue, 01 Dec 2026 | https://13.agendac"
+      "chars": 7043,
+      "preview": "[RSS · 20 items] Spectacles de Noël aux Baux-de-Provence | Wed, 02 Dec 2026 | https://13.agendacultu"
     },
     {
       "name": "Montpellier Events",
@@ -165,16 +165,16 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5760,
-      "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
+      "chars": 5784,
+      "preview": "Cepac Silo - Marseille | Site officiel MADAME ARTHUR ENSORCELLE DISNEY Cepac Silo – Site officiel | "
     },
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 226,
-      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal GOLDMEN : Conce"
+      "chars": 19,
+      "preview": "[Timeout après 10s]"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -261,7 +261,7 @@
       "url": "https://comedieclubvieuxport.com/",
       "method": "texte",
       "items": 0,
-      "chars": 4396,
+      "chars": 4316,
       "preview": "Comedie Club Vieux Port | Plateaux d'humour, stand-up à Marseille Comedie Club – Vieux Port FAMILLES"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 7856,
+      "chars": 7926,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 4235,
+      "chars": 3877,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -382,10 +382,10 @@
     "sources_skip": 0,
     "sources_rss": 14,
     "sources_jsonld": 4,
-    "sources_text": 27,
-    "sources_erreur": 2,
+    "sources_text": 26,
+    "sources_erreur": 3,
     "total_items_structured": 204,
-    "total_chars": 166236
+    "total_chars": 166393
   },
-  "timestamp": "2026-12-02T01:06:47Z"
+  "timestamp": "2026-12-03T06:09:27Z"
 }
