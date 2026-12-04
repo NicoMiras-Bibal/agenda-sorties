@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6261,
+      "chars": 6218,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5473,
+      "chars": 5455,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8995,
+      "chars": 8868,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6632,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Pézenas | Wed, 02 Dec 2026 | https://34.agendaculturel.fr/fest"
+      "chars": 6650,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Castelnau-le-Lez | Fri, 04 Dec 2026 | https://34.agendaculture"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6454,
-      "preview": "[RSS · 20 items] Marché de Noël du CCAS de Nîmes | Thu, 03 Dec 2026 | https://30.agendaculturel.fr/a"
+      "chars": 6493,
+      "preview": "[RSS · 20 items] Marché de Noël d'Alès | Fri, 04 Dec 2026 | https://30.agendaculturel.fr/festival/ma"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7043,
-      "preview": "[RSS · 20 items] Spectacles de Noël aux Baux-de-Provence | Wed, 02 Dec 2026 | https://13.agendacultu"
+      "chars": 6714,
+      "preview": "[RSS · 20 items] Rouste en showcase | Fri, 04 Dec 2026 | https://13.agendaculturel.fr/concert/marsei"
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1941,
-      "preview": "[RSS · 5 items] Bus gratuits à Sète les 13 et 20 décembre 2026 : Noël sans chercher à se garer | Tue"
+      "chars": 1894,
+      "preview": "[RSS · 5 items] Bains-Douches Othoniel à Sète : ce qu’on sait avant l’ouverture de mars 2027 | Fri, "
     },
     {
       "name": "EscapadesLR Hérault",
@@ -93,8 +93,8 @@
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 2057,
-      "preview": "Victoire 2 – Salle de concert et studios à Montpellier Passi + Tanis : le concert du samedi 31 octob"
+      "chars": 1950,
+      "preview": "Victoire 2 – Salle de concert et studios à Montpellier Victoire 2 – Salle de concert et studios à Sa"
     },
     {
       "name": "Théâtre Jean Vilar Montpellier",
@@ -165,8 +165,8 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5784,
-      "preview": "Cepac Silo - Marseille | Site officiel MADAME ARTHUR ENSORCELLE DISNEY Cepac Silo – Site officiel | "
+      "chars": 5510,
+      "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
       "name": "Le Dôme Marseille",
@@ -213,7 +213,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8167,
+      "chars": 8149,
       "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
     },
     {
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2925,
-      "preview": "[RSS · 10 items] FESTIVAL MONDIAL DE LA MAGIE | Tue, 01 Dec 2026 | https://adamconcerts.com/festival"
+      "chars": 3016,
+      "preview": "[RSS · 10 items] IRISH CELTIC | Fri, 04 Dec 2026 | https://adamconcerts.com/irish-celtic-8-66610/ | "
     },
     {
       "name": "Marseille Comedy Club",
@@ -277,8 +277,8 @@
       "url": "https://almadance.fr/soirees-danse-montpelier-bachata-salsa-kizomba/",
       "method": "JSON-LD",
       "items": 4,
-      "chars": 1187,
-      "preview": "[JSON-LD · 4 événements] ALMA HEBDO BACHATA #9 | 2026-12-02 | El Salon de Tango, Mauguio | Profitez "
+      "chars": 1189,
+      "preview": "[JSON-LD · 4 événements] ALMA EVENT ÉDITION 3 | 2026-12-05 | El Salon de Tango, Mauguio | Participez"
     },
     {
       "name": "Liste Salsa d'Olivier Hérault 34",
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3923,
+      "chars": 3898,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 7926,
+      "chars": 8005,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3877,
+      "chars": 4052,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 26,
     "sources_erreur": 3,
     "total_items_structured": 204,
-    "total_chars": 166393
+    "total_chars": 165809
   },
-  "timestamp": "2026-12-03T06:09:27Z"
+  "timestamp": "2026-12-04T14:17:31Z"
 }
