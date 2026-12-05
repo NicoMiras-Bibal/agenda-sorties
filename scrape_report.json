@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6218,
+      "chars": 6114,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5455,
+      "chars": 5403,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8868,
+      "chars": 8865,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,7 +29,7 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6650,
+      "chars": 6657,
       "preview": "[RSS · 20 items] Spectacles de Noël à Castelnau-le-Lez | Fri, 04 Dec 2026 | https://34.agendaculture"
     },
     {
@@ -37,16 +37,16 @@
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6493,
-      "preview": "[RSS · 20 items] Marché de Noël d'Alès | Fri, 04 Dec 2026 | https://30.agendaculturel.fr/festival/ma"
+      "chars": 6419,
+      "preview": "[RSS · 20 items] Marché de Noël d'Alès | Sat, 05 Dec 2026 | https://30.agendaculturel.fr/festival/ma"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6714,
-      "preview": "[RSS · 20 items] Rouste en showcase | Fri, 04 Dec 2026 | https://13.agendaculturel.fr/concert/marsei"
+      "chars": 6856,
+      "preview": "[RSS · 20 items] Marché de Noël du Vignoble du Roy René | Sat, 05 Dec 2026 | https://13.agendacultur"
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1894,
-      "preview": "[RSS · 5 items] Bains-Douches Othoniel à Sète : ce qu’on sait avant l’ouverture de mars 2027 | Fri, "
+      "chars": 1910,
+      "preview": "[RSS · 5 items] Parking de la Promenade à Agde : 3 heures gratuites les week-ends de décembre | Fri,"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -101,7 +101,7 @@
       "url": "https://theatrejeanvilar.montpellier.fr/la-saison",
       "method": "texte",
       "items": 0,
-      "chars": 3635,
+      "chars": 3493,
       "preview": "La programmation | Théâtre Jean Vilar Aller au contenu principal Télécharger le programme Théâtre - "
     },
     {
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda mar. 05 janv. de 14h00 à 16h00 Tous les mardis de 14h00 à 16h00 Le Secours p"
+      "preview": "Halle Tropisme - Agenda mer. 06 janv. de 10h00 à 16h00 Tous les mercredis de 10h00 à 16h00 accueil d"
     },
     {
       "name": "Paloma Nîmes",
@@ -165,16 +165,16 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5510,
+      "chars": 5492,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 19,
-      "preview": "[Timeout après 10s]"
+      "chars": 157,
+      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal En concert à Ma"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8063,
+      "chars": 8076,
       "preview": "[JSON-LD · 25 événements] Jérémy Charbonnel - Seul Tout - Tournée | 2026-12-12 | Vergeze Espace, Ver"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8005,
+      "chars": 7989,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 4052,
+      "chars": 4841,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -382,10 +382,10 @@
     "sources_skip": 0,
     "sources_rss": 14,
     "sources_jsonld": 4,
-    "sources_text": 26,
-    "sources_erreur": 3,
+    "sources_text": 27,
+    "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 165809
+    "total_chars": 166505
   },
-  "timestamp": "2026-12-04T14:17:31Z"
+  "timestamp": "2026-12-05T15:10:15Z"
 }
