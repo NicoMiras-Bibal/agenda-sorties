@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6043,
+      "chars": 6132,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5566,
+      "chars": 5552,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9041,
+      "chars": 9113,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6697,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Villeneuve-lès-Maguelone | Sun, 06 Dec 2026 | https://34.agend"
+      "chars": 6662,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Portiragnes | Mon, 07 Dec 2026 | https://34.agendaculturel.fr/"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6545,
-      "preview": "[RSS · 20 items] Marché de Noël d'Alès | Sun, 06 Dec 2026 | https://30.agendaculturel.fr/festival/ma"
+      "chars": 6895,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Martin-de-Valgalgues | Tue, 08 Dec 2026 | https://30.age"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6752,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Eyragues | Sun, 06 Dec 2026 | https://13.agendaculturel.fr/fes"
+      "chars": 6888,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Eygalières | Tue, 08 Dec 2026 | https://13.agendaculturel.fr/f"
     },
     {
       "name": "Montpellier Events",
@@ -125,8 +125,8 @@
       "url": "https://www.lejam.com/",
       "method": "RSS",
       "items": 10,
-      "chars": 3600,
-      "preview": "[RSS · 10 items] ELVETT + 1ère partie : LA STREGA – LE 05/03 ZN Production présente | Fri, 05 Mar 20"
+      "chars": 3366,
+      "preview": "[RSS · 10 items] JEUDI JE CHANTE ! + SARAH AMIEL – LE 04/03 Jam Découverte | Thu, 04 Mar 2027 | http"
     },
     {
       "name": "Halle Tropisme Montpellier",
@@ -134,15 +134,15 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda Du jeu. 03 déc. au dim. 13 déc. 7 artistes dans la Cité Créative Fenêtre sur"
+      "preview": "Halle Tropisme - Agenda Tous les mardis un atelier d'initiation avec les artistes des ateliers Tropi"
     },
     {
       "name": "Paloma Nîmes",
       "url": "https://paloma-nimes.fr/agenda/",
       "method": "RSS",
       "items": 10,
-      "chars": 3900,
-      "preview": "[RSS · 10 items] Une bulle musicale au cœur des soins | Thu, 12 Nov 2026 | https://paloma-nimes.fr/b"
+      "chars": 3838,
+      "preview": "[RSS · 10 items] GXRLS GXRLS GXRLS : la playlist ! | Tue, 08 Dec 2026 | https://paloma-nimes.fr/blog"
     },
     {
       "name": "Festival de Nîmes",
@@ -165,8 +165,8 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5406,
-      "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
+      "chars": 5475,
+      "preview": "Cepac Silo - Marseille | Site officiel Lynda Lemay et Jean-Felix Lalanne Cepac Silo – Site officiel "
     },
     {
       "name": "Le Dôme Marseille",
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 3048,
-      "preview": "[RSS · 10 items] DAVID VOINSON | Mon, 07 Dec 2026 | https://adamconcerts.com/david-voinson-66891/ | "
+      "chars": 3091,
+      "preview": "[RSS · 10 items] CHANTAL GOYA | Tue, 08 Dec 2026 | https://adamconcerts.com/chantal-goya-19-66863/ |"
     },
     {
       "name": "Marseille Comedy Club",
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3574,
+      "chars": 3402,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8416,
+      "chars": 8046,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 4300,
+      "chars": 3909,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 165827
+    "total_chars": 165308
   },
-  "timestamp": "2026-12-07T18:22:36Z"
+  "timestamp": "2026-12-08T17:37:13Z"
 }
