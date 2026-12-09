@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6132,
+      "chars": 6034,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5552,
+      "chars": 5497,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9113,
+      "chars": 8809,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,7 +29,7 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6662,
+      "chars": 6673,
       "preview": "[RSS · 20 items] Spectacles de Noël à Portiragnes | Mon, 07 Dec 2026 | https://34.agendaculturel.fr/"
     },
     {
@@ -37,7 +37,7 @@
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6895,
+      "chars": 6935,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Martin-de-Valgalgues | Tue, 08 Dec 2026 | https://30.age"
     },
     {
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6888,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Eygalières | Tue, 08 Dec 2026 | https://13.agendaculturel.fr/f"
+      "chars": 6872,
+      "preview": "[RSS · 20 items] Festival de théâtre Migrant’Scène, La vie d’Aboubakar | Wed, 09 Dec 2026 | https://"
     },
     {
       "name": "Montpellier Events",
@@ -93,7 +93,7 @@
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 2100,
+      "chars": 2067,
       "preview": "Victoire 2 – Salle de concert et studios à Montpellier Victoire 2 – Salle de concert et studios à Sa"
     },
     {
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda Tous les mardis un atelier d'initiation avec les artistes des ateliers Tropi"
+      "preview": "Halle Tropisme - Agenda Du jeu. 03 déc. au dim. 13 déc. 7 artistes dans la Cité Créative Fenêtre sur"
     },
     {
       "name": "Paloma Nîmes",
@@ -165,16 +165,16 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5475,
-      "preview": "Cepac Silo - Marseille | Site officiel Lynda Lemay et Jean-Felix Lalanne Cepac Silo – Site officiel "
+      "chars": 5351,
+      "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
       "method": "texte",
       "items": 0,
-      "chars": 157,
-      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal En concert à Ma"
+      "chars": 193,
+      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal BALLET ET MUSIQ"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 3091,
-      "preview": "[RSS · 10 items] CHANTAL GOYA | Tue, 08 Dec 2026 | https://adamconcerts.com/chantal-goya-19-66863/ |"
+      "chars": 2993,
+      "preview": "[RSS · 10 items] MOSIMANN | Wed, 09 Dec 2026 | https://adamconcerts.com/mosimann-66845/ | Mosimann s"
     },
     {
       "name": "Marseille Comedy Club",
@@ -269,7 +269,7 @@
       "url": "https://templededanse.com/soirees-temple-de-la-danse-montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 1977,
+      "chars": 2257,
       "preview": "Le Temple — bistro, bar dansant & école de danse à Lattes 260 rue du Puech Radier · Lattes On y dîne"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3402,
+      "chars": 3574,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8046,
+      "chars": 8585,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3909,
+      "chars": 4164,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 165308
+    "total_chars": 165913
   },
-  "timestamp": "2026-12-08T17:37:13Z"
+  "timestamp": "2026-12-09T19:54:58Z"
 }
