@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6034,
+      "chars": 6079,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5497,
+      "chars": 5488,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8809,
+      "chars": 9532,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,7 +29,7 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6673,
+      "chars": 6834,
       "preview": "[RSS · 20 items] Spectacles de Noël à Portiragnes | Mon, 07 Dec 2026 | https://34.agendaculturel.fr/"
     },
     {
@@ -37,7 +37,7 @@
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6935,
+      "chars": 6896,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Martin-de-Valgalgues | Tue, 08 Dec 2026 | https://30.age"
     },
     {
@@ -45,15 +45,15 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6872,
-      "preview": "[RSS · 20 items] Festival de théâtre Migrant’Scène, La vie d’Aboubakar | Wed, 09 Dec 2026 | https://"
+      "chars": 6559,
+      "preview": "[RSS · 20 items] Barry Douglas : Promenades | Thu, 10 Dec 2026 | https://13.agendaculturel.fr/concer"
     },
     {
       "name": "Montpellier Events",
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 731,
+      "chars": 727,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
@@ -85,7 +85,7 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 424,
+      "chars": 420,
       "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... TRANSFÉRÉ AU ZÉNI"
     },
     {
@@ -93,7 +93,7 @@
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 2067,
+      "chars": 2065,
       "preview": "Victoire 2 – Salle de concert et studios à Montpellier Victoire 2 – Salle de concert et studios à Sa"
     },
     {
@@ -109,8 +109,8 @@
       "url": "https://www.opera-orchestre-montpellier.fr/",
       "method": "RSS",
       "items": 10,
-      "chars": 3351,
-      "preview": "[RSS · 10 items] Exils #3 | Entretien avec Elżbieta Sikora, compositrice du Concerto pour flûte en c"
+      "chars": 3440,
+      "preview": "[RSS · 10 items] L’Orchestre et Opéra Junior s’envolent vers la Corée du Sud ! | Thu, 10 Dec 2026 | "
     },
     {
       "name": "Domaine d'O Montpellier",
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda Du jeu. 03 déc. au dim. 13 déc. 7 artistes dans la Cité Créative Fenêtre sur"
+      "preview": "Halle Tropisme - Agenda mar. 16 févr. de 18h30 à 20h00 Tous les mardis de 18h30 à 20h00 Ici on danse"
     },
     {
       "name": "Paloma Nîmes",
@@ -165,7 +165,7 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5351,
+      "chars": 5250,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
@@ -213,7 +213,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8149,
+      "chars": 8115,
       "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
     },
     {
@@ -278,7 +278,7 @@
       "method": "JSON-LD",
       "items": 4,
       "chars": 1192,
-      "preview": "[JSON-LD · 4 événements] ALMA HEBDO BACHATA #10 | 2026-12-09 | El Salon de Tango, Mauguio | Profitez"
+      "preview": "[JSON-LD · 4 événements] ALMA HEBDO BACHATA #11 | 2026-12-16 | El Salon de Tango, Mauguio | Profitez"
     },
     {
       "name": "Liste Salsa d'Olivier Hérault 34",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8585,
+      "chars": 7986,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 4164,
+      "chars": 3931,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 165913
+    "total_chars": 165593
   },
-  "timestamp": "2026-12-09T19:54:58Z"
+  "timestamp": "2026-12-10T21:55:41Z"
 }
