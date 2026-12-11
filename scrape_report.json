@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6079,
+      "chars": 6184,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5488,
+      "chars": 5548,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9532,
+      "chars": 9523,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6834,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Portiragnes | Mon, 07 Dec 2026 | https://34.agendaculturel.fr/"
+      "chars": 6732,
+      "preview": "[RSS · 20 items] Bienvenue dans la jungle | Fri, 11 Dec 2026 | https://34.agendaculturel.fr/theatre/"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6896,
+      "chars": 6946,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Martin-de-Valgalgues | Tue, 08 Dec 2026 | https://30.age"
     },
     {
@@ -45,15 +45,15 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6559,
-      "preview": "[RSS · 20 items] Barry Douglas : Promenades | Thu, 10 Dec 2026 | https://13.agendaculturel.fr/concer"
+      "chars": 6677,
+      "preview": "[RSS · 20 items] First English comedy show in Marseille! | Fri, 11 Dec 2026 | https://13.agendacultu"
     },
     {
       "name": "Montpellier Events",
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 727,
+      "chars": 703,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1951,
-      "preview": "[RSS · 5 items] Navette gratuite pour le BAZR Festival à Sète, du 11 au 13 décembre 2026 | Mon, 07 D"
+      "chars": 1953,
+      "preview": "[RSS · 5 items] Concours de décorations de Noël à Poussan : inscrivez-vous avant le 18 décembre | Fr"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -85,15 +85,15 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 420,
-      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... TRANSFÉRÉ AU ZÉNI"
+      "chars": 396,
+      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... REPORTÉ LE 08/02/"
     },
     {
       "name": "Victoire 2 Saint-Jean-de-Védas",
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 2065,
+      "chars": 2201,
       "preview": "Victoire 2 – Salle de concert et studios à Montpellier Victoire 2 – Salle de concert et studios à Sa"
     },
     {
@@ -101,7 +101,7 @@
       "url": "https://theatrejeanvilar.montpellier.fr/la-saison",
       "method": "texte",
       "items": 0,
-      "chars": 3493,
+      "chars": 3319,
       "preview": "La programmation | Théâtre Jean Vilar Aller au contenu principal Télécharger le programme Théâtre - "
     },
     {
@@ -109,8 +109,8 @@
       "url": "https://www.opera-orchestre-montpellier.fr/",
       "method": "RSS",
       "items": 10,
-      "chars": 3440,
-      "preview": "[RSS · 10 items] L’Orchestre et Opéra Junior s’envolent vers la Corée du Sud ! | Thu, 10 Dec 2026 | "
+      "chars": 3459,
+      "preview": "[RSS · 10 items] Quand la musique soutient le soin en oncologie | Fri, 11 Dec 2026 | https://www.ope"
     },
     {
       "name": "Domaine d'O Montpellier",
@@ -165,7 +165,7 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5250,
+      "chars": 5295,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
@@ -213,7 +213,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8115,
+      "chars": 8147,
       "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
     },
     {
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2993,
-      "preview": "[RSS · 10 items] MOSIMANN | Wed, 09 Dec 2026 | https://adamconcerts.com/mosimann-66845/ | Mosimann s"
+      "chars": 3011,
+      "preview": "[RSS · 10 items] DRAG RACE FRANCE LIVE | Fri, 11 Dec 2026 | https://adamconcerts.com/drag-race-franc"
     },
     {
       "name": "Marseille Comedy Club",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 7986,
+      "chars": 7883,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3931,
+      "chars": 4951,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 165593
+    "total_chars": 166762
   },
-  "timestamp": "2026-12-10T21:55:41Z"
+  "timestamp": "2026-12-11T22:49:20Z"
 }

@@ -1,37 +1,37 @@
-[generate.py] 2026-12-10
+[generate.py] 2026-12-11
 Lecture agenda-config.md...
   29 événements manuels
 /home/runner/work/agenda-sorties/agenda-sorties/generate.py:346: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   ts = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 Scraping des sources...
   [1/47] Scraping : JDS Montpellier
-    → texte, 6079 chars
+    → texte, 6184 chars
   [2/47] Scraping : JDS Nîmes
-    → texte, 5488 chars
+    → texte, 5548 chars
   [3/47] Scraping : JDS Marseille
-    → texte, 9532 chars
+    → texte, 9523 chars
   [4/47] Scraping : Agenda Culturel 34 Montpellier
-    → RSS, 6834 chars, 20 items
+    → RSS, 6732 chars, 20 items
   [5/47] Scraping : Agenda Culturel 30 Nîmes
-    → RSS, 6896 chars, 20 items
+    → RSS, 6946 chars, 20 items
   [6/47] Scraping : Agenda Culturel 13 Marseille
-    → RSS, 6559 chars, 20 items
+    → RSS, 6677 chars, 20 items
   [7/47] Scraping : Montpellier Events
-    → texte, 727 chars
+    → texte, 703 chars
   [8/47] Scraping : IciSète
-    → RSS, 1951 chars, 5 items
+    → RSS, 1953 chars, 5 items
   [9/47] Scraping : EscapadesLR Hérault
     → JSON-LD, 25 chars, 1 items
   [10/47] Scraping : Zénith Sud Montpellier
     → texte, 164 chars
   [11/47] Scraping : Le Corum Montpellier
-    → texte, 420 chars
+    → texte, 396 chars
   [12/47] Scraping : Victoire 2 Saint-Jean-de-Védas
-    → texte, 2065 chars
+    → texte, 2201 chars
   [13/47] Scraping : Théâtre Jean Vilar Montpellier
-    → texte, 3493 chars
+    → texte, 3319 chars
   [14/47] Scraping : Opéra Comédie Montpellier
-    → RSS, 3440 chars, 10 items
+    → RSS, 3459 chars, 10 items
   [15/47] Scraping : Domaine d'O Montpellier
     → texte, 1017 chars
   [16/47] Scraping : Le Jam Montpellier (jazz)
@@ -45,7 +45,7 @@ Scraping des sources...
   [20/47] Scraping : Théâtre de Nîmes
     → RSS, 1732 chars, 10 items
   [21/47] Scraping : Le Silo Marseille
-    → texte, 5250 chars
+    → texte, 5295 chars
   [22/47] Scraping : Le Dôme Marseille
     → texte, 193 chars
   [23/47] Scraping : La Friche Belle de Mai
@@ -57,13 +57,13 @@ Scraping des sources...
   [26/47] Scraping : Scène de Bayssan Béziers
     → erreur, 10 chars
   [27/47] Scraping : JDS Humour Montpellier
-    → JSON-LD, 8115 chars, 25 items
+    → JSON-LD, 8147 chars, 25 items
   [28/47] Scraping : JDS Humour Nîmes
     → JSON-LD, 8036 chars, 25 items
   [29/47] Scraping : Fnac Humour Montpellier
     → erreur, 19 chars
   [30/47] Scraping : Adam Concerts Humour
-    → RSS, 2993 chars, 10 items
+    → RSS, 3011 chars, 10 items
   [31/47] Scraping : Marseille Comedy Club
     → RSS, 621 chars, 2 items
   [32/47] Scraping : Garage Comedy Marseille
@@ -93,9 +93,9 @@ Scraping des sources...
   [44/47] Scraping : Kidiklik Montpellier-Nîmes
     → texte, 3574 chars
   [45/47] Scraping : AlloCiné Pathé Odysseum
-    → texte, 7986 chars
+    → texte, 7883 chars
   [46/47] Scraping : AlloCiné Mégarama Saint-Gély
-    → texte, 3931 chars
+    → texte, 4951 chars
   [47/47] Scraping : Arènes de Béziers Feria 2026
     → RSS, 2013 chars, 10 items
 Sauvegarde scrape_report.json...
@@ -136,15 +136,15 @@ Recherches Gemini Search (couche 3)...
   [Gemini 15/15] Films cinéma Pathé Odysseum
     → Erreur : ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-
   Gemini non disponible — pipeline continue avec scrape seul
-  Scrape tronqué : 169299 → 110000 chars
+  Scrape tronqué : 170468 → 110000 chars
   Contenu total Claude : 110000 chars (scrape seul)
 Conversion événements manuels...
   0 événements confirmés (agenda-config.md)
 Extraction nouveaux événements depuis le scrape + Gemini (claude-haiku-4-5)...
-  [Claude raw début] '```json\n[{"date":"2026-12-11","titre":"Florent Pagny - 65 Tour","cat":"concert","lieu":"Pérols, Montpellier","note":"La Suite du Retour","fils":false,"stars":2,"section":"concerts","url":"https://www.jds.fr/montpellier/agenda/","gratuit":false,"groupe":""},{"date":"2026-12-15","titre":"Claudio Capéo'
-  99 nouveaux événements extraits depuis les sources
-  Filtre scrapés : -1 passés, -0 génériques, 0 cat. corrigées → 98 retenus
-  Total : 98 événements (0 manuels + 98 scrapés)
+  [Claude raw début] '```json\n[{"date":"2026-12-11","titre":"Michèle Laroque & Kad Merad - L\'âge bête","cat":"humour","lieu":"Montpellier","note":"Spectacle de comédie","fils":false,"stars":2,"section":"humour","url":"https://www.jds.fr/montpellier/spectacles/humour/michele-laroque-et-kad-merad-l-age-bete-tournee-884692_'
+  72 nouveaux événements extraits depuis les sources
+  Filtre scrapés : -0 passés, -0 génériques, 0 cat. corrigées → 72 retenus
+  Total : 72 événements (0 manuels + 72 scrapés)
 Sauvegarde events_extracted.json...
 Injection dans template2.html...
 index.html généré avec succès.
