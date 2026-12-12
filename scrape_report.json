@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6184,
+      "chars": 6000,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5548,
+      "chars": 5457,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9523,
+      "chars": 9043,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6732,
-      "preview": "[RSS · 20 items] Bienvenue dans la jungle | Fri, 11 Dec 2026 | https://34.agendaculturel.fr/theatre/"
+      "chars": 6597,
+      "preview": "[RSS · 20 items] Holy Broken en concert | Sat, 12 Dec 2026 | https://34.agendaculturel.fr/concert/ca"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6946,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Martin-de-Valgalgues | Tue, 08 Dec 2026 | https://30.age"
+      "chars": 7022,
+      "preview": "[RSS · 20 items] La Fête du Feu de La Bégude | Sat, 12 Dec 2026 | https://30.agendaculturel.fr/arts-"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6677,
-      "preview": "[RSS · 20 items] First English comedy show in Marseille! | Fri, 11 Dec 2026 | https://13.agendacultu"
+      "chars": 6882,
+      "preview": "[RSS · 20 items] Noël à la ferme des Pennes-Mirabeau | Sat, 12 Dec 2026 | https://13.agendaculturel."
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1953,
-      "preview": "[RSS · 5 items] Concours de décorations de Noël à Poussan : inscrivez-vous avant le 18 décembre | Fr"
+      "chars": 2004,
+      "preview": "[RSS · 5 items] Noël 2026 au CHU de Montpellier : l’association Astrid-MRCPI auprès des enfants | Sa"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -93,7 +93,7 @@
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 2201,
+      "chars": 2365,
       "preview": "Victoire 2 – Salle de concert et studios à Montpellier Victoire 2 – Salle de concert et studios à Sa"
     },
     {
@@ -117,7 +117,7 @@
       "url": "https://www.domainedo.fr/spectacles/tous-les-spectacles",
       "method": "texte",
       "items": 0,
-      "chars": 1017,
+      "chars": 995,
       "preview": "| Cité européenne du théâtre Domaine d'O Montpellier Aller au contenu principal Tous les spectacles "
     },
     {
@@ -165,16 +165,16 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5295,
+      "chars": 5286,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 193,
-      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal BALLET ET MUSIQ"
+      "chars": 19,
+      "preview": "[Timeout après 10s]"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -213,7 +213,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8147,
+      "chars": 8097,
       "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
     },
     {
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8036,
+      "chars": 8011,
       "preview": "[JSON-LD · 25 événements] Jérémy Charbonnel - Seul Tout - Tournée | 2026-12-12 | Vergeze Espace, Ver"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 7883,
+      "chars": 7460,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -382,10 +382,10 @@
     "sources_skip": 0,
     "sources_rss": 14,
     "sources_jsonld": 4,
-    "sources_text": 27,
-    "sources_erreur": 2,
+    "sources_text": 26,
+    "sources_erreur": 3,
     "total_items_structured": 204,
-    "total_chars": 166762
+    "total_chars": 165665
   },
-  "timestamp": "2026-12-11T22:49:20Z"
+  "timestamp": "2026-12-12T21:30:42Z"
 }
