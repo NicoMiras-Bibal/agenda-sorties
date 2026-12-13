@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6000,
+      "chars": 5942,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5457,
+      "chars": 5550,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9043,
+      "chars": 8932,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6597,
-      "preview": "[RSS · 20 items] Holy Broken en concert | Sat, 12 Dec 2026 | https://34.agendaculturel.fr/concert/ca"
+      "chars": 6572,
+      "preview": "[RSS · 20 items] Village de Noël de La Peyrade | Sun, 13 Dec 2026 | https://34.agendaculturel.fr/fes"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7022,
-      "preview": "[RSS · 20 items] La Fête du Feu de La Bégude | Sat, 12 Dec 2026 | https://30.agendaculturel.fr/arts-"
+      "chars": 7023,
+      "preview": "[RSS · 20 items] Dick Annegarn, Chansons agricoles | Sun, 13 Dec 2026 | https://30.agendaculturel.fr"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6882,
-      "preview": "[RSS · 20 items] Noël à la ferme des Pennes-Mirabeau | Sat, 12 Dec 2026 | https://13.agendaculturel."
+      "chars": 6793,
+      "preview": "[RSS · 20 items] Récital piano voix et violoncelle | Sun, 13 Dec 2026 | https://13.agendaculturel.fr"
     },
     {
       "name": "Montpellier Events",
@@ -165,16 +165,16 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5286,
+      "chars": 5289,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 19,
-      "preview": "[Timeout après 10s]"
+      "chars": 193,
+      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal BALLET ET MUSIQ"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -213,7 +213,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8097,
+      "chars": 8244,
       "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
     },
     {
@@ -221,8 +221,8 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8011,
-      "preview": "[JSON-LD · 25 événements] Jérémy Charbonnel - Seul Tout - Tournée | 2026-12-12 | Vergeze Espace, Ver"
+      "chars": 7999,
+      "preview": "[JSON-LD · 25 événements] Anthony Joubert - le Diner de Cons | 2027-01-17 | Vergeze Espace, Vergèze "
     },
     {
       "name": "Fnac Humour Montpellier",
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3574,
+      "chars": 3402,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 7460,
+      "chars": 8051,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 4951,
+      "chars": 3855,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -382,10 +382,10 @@
     "sources_skip": 0,
     "sources_rss": 14,
     "sources_jsonld": 4,
-    "sources_text": 26,
-    "sources_erreur": 3,
+    "sources_text": 27,
+    "sources_erreur": 2,
     "total_items_structured": 204,
-    "total_chars": 165665
+    "total_chars": 165111
   },
-  "timestamp": "2026-12-12T21:30:42Z"
+  "timestamp": "2026-12-13T20:52:10Z"
 }
