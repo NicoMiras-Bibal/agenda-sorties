@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5942,
+      "chars": 6090,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5550,
+      "chars": 5565,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8932,
+      "chars": 9119,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,31 +29,31 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6572,
-      "preview": "[RSS · 20 items] Village de Noël de La Peyrade | Sun, 13 Dec 2026 | https://34.agendaculturel.fr/fes"
+      "chars": 6651,
+      "preview": "[RSS · 20 items] Chéri, on se dit tout ! | Mon, 14 Dec 2026 | https://34.agendaculturel.fr/theatre/c"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7023,
-      "preview": "[RSS · 20 items] Dick Annegarn, Chansons agricoles | Sun, 13 Dec 2026 | https://30.agendaculturel.fr"
+      "chars": 6928,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Martin-de-Valgalgues | Tue, 08 Dec 2026 | https://30.age"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6793,
-      "preview": "[RSS · 20 items] Récital piano voix et violoncelle | Sun, 13 Dec 2026 | https://13.agendaculturel.fr"
+      "chars": 6772,
+      "preview": "[RSS · 20 items] Exposition Couleurs Passions | Mon, 14 Dec 2026 | https://13.agendaculturel.fr/expo"
     },
     {
       "name": "Montpellier Events",
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 703,
+      "chars": 673,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
@@ -85,8 +85,8 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 396,
-      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... REPORTÉ LE 08/02/"
+      "chars": 366,
+      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... DÉPLACÉ AU ZÉNITH"
     },
     {
       "name": "Victoire 2 Saint-Jean-de-Védas",
@@ -165,15 +165,15 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5289,
-      "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
+      "chars": 5375,
+      "preview": "Cepac Silo - Marseille | Site officiel HIBA TAWAJI INVITE IBRAHIM MAALOUF Cepac Silo – Site officiel"
     },
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
       "method": "texte",
       "items": 0,
-      "chars": 193,
+      "chars": 234,
       "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal BALLET ET MUSIQ"
     },
     {
@@ -213,7 +213,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8244,
+      "chars": 8263,
       "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
     },
     {
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 7999,
+      "chars": 8017,
       "preview": "[JSON-LD · 25 événements] Anthony Joubert - le Diner de Cons | 2027-01-17 | Vergeze Espace, Vergèze "
     },
     {
@@ -237,16 +237,16 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 3011,
-      "preview": "[RSS · 10 items] DRAG RACE FRANCE LIVE | Fri, 11 Dec 2026 | https://adamconcerts.com/drag-race-franc"
+      "chars": 2999,
+      "preview": "[RSS · 10 items] SHEILA | Mon, 14 Dec 2026 | https://adamconcerts.com/sheila-67026/ | 65 ANS DE CARR"
     },
     {
       "name": "Marseille Comedy Club",
       "url": "https://marseillecomedyclub.com/programmation/",
-      "method": "RSS",
-      "items": 2,
-      "chars": 621,
-      "preview": "[RSS · 2 items] Test d’article de blog | Tue, 23 Jun 2026 | https://marseillecomedyclub.com/test-dar"
+      "method": "texte",
+      "items": 0,
+      "chars": 358,
+      "preview": "Programmation - Marseille Comedy Club découvrez notre programmation Vente de billets en ligne Le QG "
     },
     {
       "name": "Garage Comedy Marseille",
@@ -341,7 +341,7 @@
       "url": "https://www.citizenkid.com/montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 3832,
+      "chars": 3662,
       "preview": "Sortie enfant Montpellier, sélection d’activités et de sorties en famille sur Montpellier avec Citiz"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3402,
+      "chars": 3675,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8051,
+      "chars": 8518,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3855,
+      "chars": 3923,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -380,12 +380,12 @@
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 14,
+    "sources_rss": 13,
     "sources_jsonld": 4,
-    "sources_text": 27,
+    "sources_text": 28,
     "sources_erreur": 2,
-    "total_items_structured": 204,
-    "total_chars": 165111
+    "total_items_structured": 202,
+    "total_chars": 165891
   },
-  "timestamp": "2026-12-13T20:52:10Z"
+  "timestamp": "2026-12-15T00:25:11Z"
 }
