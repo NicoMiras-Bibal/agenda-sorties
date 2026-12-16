@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6090,
+      "chars": 6077,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5565,
+      "chars": 5554,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9119,
+      "chars": 9225,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6651,
-      "preview": "[RSS · 20 items] Chéri, on se dit tout ! | Mon, 14 Dec 2026 | https://34.agendaculturel.fr/theatre/c"
+      "chars": 6657,
+      "preview": "[RSS · 20 items] Chéri, on se dit tout ! | Tue, 15 Dec 2026 | https://34.agendaculturel.fr/theatre/c"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6928,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Martin-de-Valgalgues | Tue, 08 Dec 2026 | https://30.age"
+      "chars": 7174,
+      "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 15 Dec 2026 | https://30.agendacultu"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6772,
-      "preview": "[RSS · 20 items] Exposition Couleurs Passions | Mon, 14 Dec 2026 | https://13.agendaculturel.fr/expo"
+      "chars": 6671,
+      "preview": "[RSS · 20 items] Voix Publiques - Louisa Babari | Tue, 15 Dec 2026 | https://13.agendaculturel.fr/ex"
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 2004,
-      "preview": "[RSS · 5 items] Noël 2026 au CHU de Montpellier : l’association Astrid-MRCPI auprès des enfants | Sa"
+      "chars": 1980,
+      "preview": "[RSS · 5 items] Navettes gratuites Promenade de Noël Agde 2026 : horaires et arrêts | Tue, 15 Dec 20"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda mar. 16 févr. de 18h30 à 20h00 Tous les mardis de 18h30 à 20h00 Ici on danse"
+      "preview": "Halle Tropisme - Agenda mar. 22 déc. de 14h00 à 16h00 Tous les mardis de 14h00 à 16h00 Le Secours po"
     },
     {
       "name": "Paloma Nîmes",
@@ -157,7 +157,7 @@
       "url": "https://theatredenimes.com/programme/",
       "method": "RSS",
       "items": 10,
-      "chars": 1732,
+      "chars": 2993,
       "preview": "[RSS · 10 items] Dimitri Chamblas & Boris Charmatz | Thu, 04 Jun 2026 | https://theatredenimes.com/s"
     },
     {
@@ -165,8 +165,8 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5375,
-      "preview": "Cepac Silo - Marseille | Site officiel HIBA TAWAJI INVITE IBRAHIM MAALOUF Cepac Silo – Site officiel"
+      "chars": 5204,
+      "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
       "name": "Le Dôme Marseille",
@@ -341,7 +341,7 @@
       "url": "https://www.citizenkid.com/montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 3662,
+      "chars": 3747,
       "preview": "Sortie enfant Montpellier, sélection d’activités et de sorties en famille sur Montpellier avec Citiz"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 8518,
+      "chars": 5902,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3923,
+      "chars": 3615,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -373,8 +373,8 @@
       "url": "https://www.arenes-beziers.com/ferias-2026/",
       "method": "RSS",
       "items": 10,
-      "chars": 2013,
-      "preview": "[RSS · 10 items] Avant dernier Toro piscine de la saison ! | Wed, 19 Aug 2026 | https://www.arenes-b"
+      "chars": 2059,
+      "preview": "[RSS · 10 items] TENDIDO JEUNE – TOUTE LA TEMPORADA POUR 60€ SEULEMENT ! | Tue, 15 Dec 2026 | https:"
     }
   ],
   "totals": {
@@ -385,7 +385,7 @@
     "sources_text": 28,
     "sources_erreur": 2,
     "total_items_structured": 202,
-    "total_chars": 165891
+    "total_chars": 164397
   },
-  "timestamp": "2026-12-15T00:25:11Z"
+  "timestamp": "2026-12-16T01:52:34Z"
 }

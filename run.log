@@ -1,25 +1,25 @@
-[generate.py] 2026-12-15
+[generate.py] 2026-12-16
 Lecture agenda-config.md...
   29 événements manuels
 /home/runner/work/agenda-sorties/agenda-sorties/generate.py:346: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   ts = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 Scraping des sources...
   [1/47] Scraping : JDS Montpellier
-    → texte, 6090 chars
+    → texte, 6077 chars
   [2/47] Scraping : JDS Nîmes
-    → texte, 5565 chars
+    → texte, 5554 chars
   [3/47] Scraping : JDS Marseille
-    → texte, 9119 chars
+    → texte, 9225 chars
   [4/47] Scraping : Agenda Culturel 34 Montpellier
-    → RSS, 6651 chars, 20 items
+    → RSS, 6657 chars, 20 items
   [5/47] Scraping : Agenda Culturel 30 Nîmes
-    → RSS, 6928 chars, 20 items
+    → RSS, 7174 chars, 20 items
   [6/47] Scraping : Agenda Culturel 13 Marseille
-    → RSS, 6772 chars, 20 items
+    → RSS, 6671 chars, 20 items
   [7/47] Scraping : Montpellier Events
     → texte, 673 chars
   [8/47] Scraping : IciSète
-    → RSS, 2004 chars, 5 items
+    → RSS, 1980 chars, 5 items
   [9/47] Scraping : EscapadesLR Hérault
     → JSON-LD, 25 chars, 1 items
   [10/47] Scraping : Zénith Sud Montpellier
@@ -43,9 +43,9 @@ Scraping des sources...
   [19/47] Scraping : Festival de Nîmes
     → texte, 36 chars
   [20/47] Scraping : Théâtre de Nîmes
-    → RSS, 1732 chars, 10 items
+    → RSS, 2993 chars, 10 items
   [21/47] Scraping : Le Silo Marseille
-    → texte, 5375 chars
+    → texte, 5204 chars
   [22/47] Scraping : Le Dôme Marseille
     → texte, 234 chars
   [23/47] Scraping : La Friche Belle de Mai
@@ -89,15 +89,15 @@ Scraping des sources...
   [42/47] Scraping : Family Piknik Montpellier
     → texte, 81 chars
   [43/47] Scraping : CitizenKid Montpellier
-    → texte, 3662 chars
+    → texte, 3747 chars
   [44/47] Scraping : Kidiklik Montpellier-Nîmes
     → texte, 3675 chars
   [45/47] Scraping : AlloCiné Pathé Odysseum
-    → texte, 8518 chars
+    → texte, 5902 chars
   [46/47] Scraping : AlloCiné Mégarama Saint-Gély
-    → texte, 3923 chars
+    → texte, 3615 chars
   [47/47] Scraping : Arènes de Béziers Feria 2026
-    → RSS, 2013 chars, 10 items
+    → RSS, 2059 chars, 10 items
 Sauvegarde scrape_report.json...
   47 sources — RSS:13 JSON-LD:4 texte:28 skip:0 erreur:2 | 202 items structurés
 Recherches Gemini Search (couche 3)...
@@ -136,15 +136,15 @@ Recherches Gemini Search (couche 3)...
   [Gemini 15/15] Films cinéma Pathé Odysseum
     → Erreur : ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-
   Gemini non disponible — pipeline continue avec scrape seul
-  Scrape tronqué : 169597 → 110000 chars
+  Scrape tronqué : 168103 → 110000 chars
   Contenu total Claude : 110000 chars (scrape seul)
 Conversion événements manuels...
   0 événements confirmés (agenda-config.md)
 Extraction nouveaux événements depuis le scrape + Gemini (claude-haiku-4-5)...
-  [Claude raw début] '```json\n[{"date":"2026-12-18","titre":"Redouane Bougheraba - Mon Premier Spectacle","cat":"humour","lieu":"Sud de France Arena, Pérols","note":"Tournée des Zénith","fils":false,"stars":2,"section":"humour","url":"https://www.jds.fr/montpellier/spectacles/humour/redouane-bougheraba-mon-premier-specta'
-  83 nouveaux événements extraits depuis les sources
-  Filtre scrapés : -0 passés, -0 génériques, 0 cat. corrigées → 83 retenus
-  Total : 83 événements (0 manuels + 83 scrapés)
+  [Claude raw début] '```json\n[{"date":"2026-12-15","titre":"Chéri, on se dit tout !","cat":"theatre","lieu":"Castelnau-le-Lez, Montpellier","note":"Comédie contemporaine avec Yoan Lesavre et Alexandra Mori","fils":false,"stars":1,"section":"theatre","url":"https://34.agendaculturel.fr/theatre/castelnau-le-lez/cheri-on-s'
+  126 nouveaux événements extraits depuis les sources
+  Filtre scrapés : -21 passés, -0 génériques, 0 cat. corrigées → 105 retenus
+  Total : 105 événements (0 manuels + 105 scrapés)
 Sauvegarde events_extracted.json...
 Injection dans template2.html...
 index.html généré avec succès.
