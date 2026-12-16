@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6077,
+      "chars": 6090,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5554,
+      "chars": 5565,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9225,
+      "chars": 9136,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -30,7 +30,7 @@
       "method": "RSS",
       "items": 20,
       "chars": 6657,
-      "preview": "[RSS · 20 items] Chéri, on se dit tout ! | Tue, 15 Dec 2026 | https://34.agendaculturel.fr/theatre/c"
+      "preview": "[RSS · 20 items] Chéri, on se dit tout ! | Wed, 16 Dec 2026 | https://34.agendaculturel.fr/theatre/c"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6671,
-      "preview": "[RSS · 20 items] Voix Publiques - Louisa Babari | Tue, 15 Dec 2026 | https://13.agendaculturel.fr/ex"
+      "chars": 6725,
+      "preview": "[RSS · 20 items] Concert Ciao Bella chez Cucinava | Wed, 16 Dec 2026 | https://13.agendaculturel.fr/"
     },
     {
       "name": "Montpellier Events",
@@ -59,10 +59,10 @@
     {
       "name": "IciSète",
       "url": "https://icisete.fr/",
-      "method": "RSS",
-      "items": 5,
-      "chars": 1980,
-      "preview": "[RSS · 5 items] Navettes gratuites Promenade de Noël Agde 2026 : horaires et arrêts | Tue, 15 Dec 20"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -93,7 +93,7 @@
       "url": "https://www.victoire2.com/",
       "method": "texte",
       "items": 0,
-      "chars": 2365,
+      "chars": 2441,
       "preview": "Victoire 2 – Salle de concert et studios à Montpellier Victoire 2 – Salle de concert et studios à Sa"
     },
     {
@@ -125,8 +125,8 @@
       "url": "https://www.lejam.com/",
       "method": "RSS",
       "items": 10,
-      "chars": 3366,
-      "preview": "[RSS · 10 items] JEUDI JE CHANTE ! + SARAH AMIEL – LE 04/03 Jam Découverte | Thu, 04 Mar 2027 | http"
+      "chars": 3362,
+      "preview": "[RSS · 10 items] LE JAM SUR RADIO FM PLUS | Wed, 16 Dec 2026 | https://www.lejam.com/le-jam-sur-radi"
     },
     {
       "name": "Halle Tropisme Montpellier",
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda mar. 22 déc. de 14h00 à 16h00 Tous les mardis de 14h00 à 16h00 Le Secours po"
+      "preview": "Halle Tropisme - Agenda mar. 16 févr. de 18h30 à 20h00 Tous les mardis de 18h30 à 20h00 Ici on danse"
     },
     {
       "name": "Paloma Nîmes",
@@ -155,17 +155,17 @@
     {
       "name": "Théâtre de Nîmes",
       "url": "https://theatredenimes.com/programme/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 2993,
-      "preview": "[RSS · 10 items] Dimitri Chamblas & Boris Charmatz | Thu, 04 Jun 2026 | https://theatredenimes.com/s"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "Le Silo Marseille",
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5204,
+      "chars": 5195,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
@@ -237,16 +237,16 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2999,
-      "preview": "[RSS · 10 items] SHEILA | Mon, 14 Dec 2026 | https://adamconcerts.com/sheila-67026/ | 65 ANS DE CARR"
+      "chars": 2970,
+      "preview": "[RSS · 10 items] CHRISTOPHE MAE | Wed, 16 Dec 2026 | https://adamconcerts.com/christophe-mae-15-6712"
     },
     {
       "name": "Marseille Comedy Club",
       "url": "https://marseillecomedyclub.com/programmation/",
       "method": "texte",
       "items": 0,
-      "chars": 358,
-      "preview": "Programmation - Marseille Comedy Club découvrez notre programmation Vente de billets en ligne Le QG "
+      "chars": 2891,
+      "preview": "Programmation stand-up Marseille | Marseille Comedy Club Offre une soirée au club : la carte cadeau,"
     },
     {
       "name": "Garage Comedy Marseille",
@@ -307,10 +307,10 @@
     {
       "name": "Latinamap Festivals Été",
       "url": "https://latinamap.eu/festival-europe/festival-ete/",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 12000,
-      "preview": "Festival été 2026 : programmation latino juin, juillet, août Festival de l'été 2025 Danse de l'été l"
+      "chars": 32,
+      "preview": "[Indisponible : ConnectionError]"
     },
     {
       "name": "Jazz à Sète",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5902,
+      "chars": 6065,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,27 +365,27 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3615,
+      "chars": 3308,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
       "name": "Arènes de Béziers Feria 2026",
       "url": "https://www.arenes-beziers.com/ferias-2026/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 2059,
-      "preview": "[RSS · 10 items] TENDIDO JEUNE – TOUTE LA TEMPORADA POUR 60€ SEULEMENT ! | Tue, 15 Dec 2026 | https:"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     }
   ],
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 13,
+    "sources_rss": 10,
     "sources_jsonld": 4,
-    "sources_text": 28,
-    "sources_erreur": 2,
-    "total_items_structured": 202,
-    "total_chars": 164397
+    "sources_text": 30,
+    "sources_erreur": 3,
+    "total_items_structured": 177,
+    "total_chars": 148103
   },
-  "timestamp": "2026-12-16T01:52:34Z"
+  "timestamp": "2026-12-16T16:40:08Z"
 }
