@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6090,
+      "chars": 6098,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5565,
+      "chars": 5583,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9136,
+      "chars": 9199,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,8 +29,8 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6657,
-      "preview": "[RSS · 20 items] Chéri, on se dit tout ! | Wed, 16 Dec 2026 | https://34.agendaculturel.fr/theatre/c"
+      "chars": 6713,
+      "preview": "[RSS · 20 items] Dans la peau de ma femme | Thu, 17 Dec 2026 | https://34.agendaculturel.fr/theatre/"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6725,
-      "preview": "[RSS · 20 items] Concert Ciao Bella chez Cucinava | Wed, 16 Dec 2026 | https://13.agendaculturel.fr/"
+      "chars": 6547,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Andiol | Thu, 17 Dec 2026 | https://13.agendaculturel.fr"
     },
     {
       "name": "Montpellier Events",
@@ -59,10 +59,10 @@
     {
       "name": "IciSète",
       "url": "https://icisete.fr/",
-      "method": "texte",
-      "items": 0,
-      "chars": 98,
-      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
+      "method": "RSS",
+      "items": 5,
+      "chars": 1975,
+      "preview": "[RSS · 5 items] Dimanches artistiques à Sète 2027 : artistes, candidatez avant le 31 décembre | Wed,"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -101,7 +101,7 @@
       "url": "https://theatrejeanvilar.montpellier.fr/la-saison",
       "method": "texte",
       "items": 0,
-      "chars": 3319,
+      "chars": 3264,
       "preview": "La programmation | Théâtre Jean Vilar Aller au contenu principal Télécharger le programme Théâtre - "
     },
     {
@@ -147,25 +147,25 @@
     {
       "name": "Festival de Nîmes",
       "url": "https://www.festivaldenimes.com/programmation",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 36,
-      "preview": "Artistes Archive - Festival de Nîmes"
+      "chars": 32,
+      "preview": "[Indisponible : ConnectionError]"
     },
     {
       "name": "Théâtre de Nîmes",
       "url": "https://theatredenimes.com/programme/",
-      "method": "texte",
-      "items": 0,
-      "chars": 98,
-      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
+      "method": "RSS",
+      "items": 10,
+      "chars": 2993,
+      "preview": "[RSS · 10 items] Dimitri Chamblas & Boris Charmatz | Thu, 04 Jun 2026 | https://theatredenimes.com/s"
     },
     {
       "name": "Le Silo Marseille",
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5195,
+      "chars": 5198,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
@@ -278,7 +278,7 @@
       "method": "JSON-LD",
       "items": 4,
       "chars": 1192,
-      "preview": "[JSON-LD · 4 événements] ALMA HEBDO BACHATA #11 | 2026-12-16 | El Salon de Tango, Mauguio | Profitez"
+      "preview": "[JSON-LD · 4 événements] ALMA HEBDO BACHATA #12 | 2027-01-06 | El Salon de Tango, Mauguio | Profitez"
     },
     {
       "name": "Liste Salsa d'Olivier Hérault 34",
@@ -307,10 +307,10 @@
     {
       "name": "Latinamap Festivals Été",
       "url": "https://latinamap.eu/festival-europe/festival-ete/",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 32,
-      "preview": "[Indisponible : ConnectionError]"
+      "chars": 12000,
+      "preview": "Festival été 2026 : programmation latino juin, juillet, août Festival de l'été 2025 Danse de l'été l"
     },
     {
       "name": "Jazz à Sète",
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3675,
+      "chars": 3687,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 6065,
+      "chars": 5402,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -371,21 +371,21 @@
     {
       "name": "Arènes de Béziers Feria 2026",
       "url": "https://www.arenes-beziers.com/ferias-2026/",
-      "method": "texte",
-      "items": 0,
-      "chars": 98,
-      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
+      "method": "RSS",
+      "items": 10,
+      "chars": 2059,
+      "preview": "[RSS · 10 items] TENDIDO JEUNE – TOUTE LA TEMPORADA POUR 60€ SEULEMENT ! | Tue, 15 Dec 2026 | https:"
     }
   ],
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 10,
+    "sources_rss": 13,
     "sources_jsonld": 4,
-    "sources_text": 30,
+    "sources_text": 27,
     "sources_erreur": 3,
-    "total_items_structured": 177,
-    "total_chars": 148103
+    "total_items_structured": 202,
+    "total_chars": 166064
   },
-  "timestamp": "2026-12-16T16:40:08Z"
+  "timestamp": "2026-12-17T12:18:57Z"
 }

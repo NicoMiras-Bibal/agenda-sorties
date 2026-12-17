@@ -1,35 +1,9 @@
 {
-  "timestamp": "2026-12-16T16:40:08Z",
+  "timestamp": "2026-12-17T12:18:57Z",
   "model": "claude-haiku-4-5",
   "last_fresh_date": "2026-12-16",
-  "events_count": 105,
+  "events_count": 103,
   "events": [
-    {
-      "date": "2026-12-16",
-      "titre": "Casse-Noisette - Ballet & Orchestre",
-      "cat": "danse",
-      "lieu": "Dôme de Marseille, Marseille",
-      "note": "Production classique Franceconcert",
-      "fils": true,
-      "stars": 2,
-      "section": "danse",
-      "url": "https://www.jds.fr/marseille/spectacles/ballet/casse-noisette-ballet-orchestre-paris-tournee-2026-2027-1900481_A",
-      "gratuit": false,
-      "groupe": ""
-    },
-    {
-      "date": "2026-12-16",
-      "titre": "OM Stadium Tour - Visites Guidées",
-      "cat": "activite",
-      "lieu": "Stade CEPAC Vélodrome, Marseille",
-      "note": "Visite immersive des coulisses du stade OM",
-      "fils": false,
-      "stars": 1,
-      "section": "expos",
-      "url": "https://www.jds.fr/marseille/sorties-loisirs-activites/visites-guidees/om-stadium-tour-visites-guidees-1899784_A",
-      "gratuit": false,
-      "groupe": ""
-    },
     {
       "date": "2026-12-18",
       "titre": "Vérino - Rodéo",
