@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6098,
+      "chars": 6070,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5583,
+      "chars": 5576,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9199,
+      "chars": 8922,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6713,
-      "preview": "[RSS · 20 items] Dans la peau de ma femme | Thu, 17 Dec 2026 | https://34.agendaculturel.fr/theatre/"
+      "chars": 6698,
+      "preview": "[RSS · 20 items] Concert Rock & Pulls moches | Fri, 18 Dec 2026 | https://34.agendaculturel.fr/conce"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7174,
+      "chars": 7256,
       "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 15 Dec 2026 | https://30.agendacultu"
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6547,
+      "chars": 6826,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Andiol | Thu, 17 Dec 2026 | https://13.agendaculturel.fr"
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1975,
-      "preview": "[RSS · 5 items] Dimanches artistiques à Sète 2027 : artistes, candidatez avant le 31 décembre | Wed,"
+      "chars": 1948,
+      "preview": "[RSS · 5 items] Étang de Thau fermé : l’agglo vote une motion de soutien aux conchyliculteurs | Thu,"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -117,7 +117,7 @@
       "url": "https://www.domainedo.fr/spectacles/tous-les-spectacles",
       "method": "texte",
       "items": 0,
-      "chars": 995,
+      "chars": 976,
       "preview": "| Cité européenne du théâtre Domaine d'O Montpellier Aller au contenu principal Tous les spectacles "
     },
     {
@@ -141,16 +141,16 @@
       "url": "https://paloma-nimes.fr/agenda/",
       "method": "RSS",
       "items": 10,
-      "chars": 3838,
-      "preview": "[RSS · 10 items] GXRLS GXRLS GXRLS : la playlist ! | Tue, 08 Dec 2026 | https://paloma-nimes.fr/blog"
+      "chars": 3945,
+      "preview": "[RSS · 10 items] GIVE IT TO ME – LA PLAYLIST POUR SE METTRE DANS L’AMBIANCE DE LA PALOMA PAPOTE AVEC"
     },
     {
       "name": "Festival de Nîmes",
       "url": "https://www.festivaldenimes.com/programmation",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 32,
-      "preview": "[Indisponible : ConnectionError]"
+      "chars": 36,
+      "preview": "Artistes Archive - Festival de Nîmes"
     },
     {
       "name": "Théâtre de Nîmes",
@@ -165,7 +165,7 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5198,
+      "chars": 5224,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8017,
+      "chars": 8018,
       "preview": "[JSON-LD · 25 événements] Anthony Joubert - le Diner de Cons | 2027-01-17 | Vergeze Espace, Vergèze "
     },
     {
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2970,
-      "preview": "[RSS · 10 items] CHRISTOPHE MAE | Wed, 16 Dec 2026 | https://adamconcerts.com/christophe-mae-15-6712"
+      "chars": 2899,
+      "preview": "[RSS · 10 items] MERYEM BENOUA | Fri, 18 Dec 2026 | https://adamconcerts.com/meryem-benoua-4-67110/ "
     },
     {
       "name": "Marseille Comedy Club",
@@ -291,10 +291,10 @@
     {
       "name": "Toutlemondedanse Montpellier",
       "url": "https://www.toutlemondedanse.fr/ville/montpellier",
-      "method": "texte",
-      "items": 0,
-      "chars": 979,
-      "preview": "Tout le monde Danse Ã  Montpellier ! SoirÃ©es salsa, kiz et rock prÃ¨s de Montpellier Votre ville : "
+      "method": "RSS",
+      "items": 20,
+      "chars": 5839,
+      "preview": "[RSS · 20 items] Rock | Thu, 17 Dec 2026 | https://www.toutlemondedanse.fr/danses/rock | Fiche compl"
     },
     {
       "name": "Tempo Latino Vic-Fezensac",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5402,
+      "chars": 5748,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3308,
+      "chars": 3656,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -380,12 +380,12 @@
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 13,
+    "sources_rss": 14,
     "sources_jsonld": 4,
     "sources_text": 27,
-    "sources_erreur": 3,
-    "total_items_structured": 202,
-    "total_chars": 166064
+    "sources_erreur": 2,
+    "total_items_structured": 222,
+    "total_chars": 171673
   },
-  "timestamp": "2026-12-17T12:18:57Z"
+  "timestamp": "2026-12-18T11:56:48Z"
 }
