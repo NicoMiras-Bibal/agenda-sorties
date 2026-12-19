@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6070,
+      "chars": 5931,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5576,
+      "chars": 5538,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8922,
+      "chars": 8924,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6698,
-      "preview": "[RSS · 20 items] Concert Rock & Pulls moches | Fri, 18 Dec 2026 | https://34.agendaculturel.fr/conce"
+      "chars": 6561,
+      "preview": "[RSS · 20 items] Concert de Noël, chorale « La Marsilia » | Sat, 19 Dec 2026 | https://34.agendacult"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7256,
+      "chars": 7052,
       "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 15 Dec 2026 | https://30.agendacultu"
     },
     {
@@ -45,15 +45,15 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6826,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Andiol | Thu, 17 Dec 2026 | https://13.agendaculturel.fr"
+      "chars": 6654,
+      "preview": "[RSS · 20 items] Pierrick Sorin, Malices et simulacres | Sat, 19 Dec 2026 | https://13.agendaculture"
     },
     {
       "name": "Montpellier Events",
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 673,
+      "chars": 629,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1948,
-      "preview": "[RSS · 5 items] Étang de Thau fermé : l’agglo vote une motion de soutien aux conchyliculteurs | Thu,"
+      "chars": 1957,
+      "preview": "[RSS · 5 items] Parking du Canal à Sète : fermeture pour travaux du 1er janvier au 8 février | Fri, "
     },
     {
       "name": "EscapadesLR Hérault",
@@ -85,7 +85,7 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 366,
+      "chars": 322,
       "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... DÉPLACÉ AU ZÉNITH"
     },
     {
@@ -117,7 +117,7 @@
       "url": "https://www.domainedo.fr/spectacles/tous-les-spectacles",
       "method": "texte",
       "items": 0,
-      "chars": 976,
+      "chars": 932,
       "preview": "| Cité européenne du théâtre Domaine d'O Montpellier Aller au contenu principal Tous les spectacles "
     },
     {
@@ -213,8 +213,8 @@
       "url": "https://www.jds.fr/montpellier/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8263,
-      "preview": "[JSON-LD · 25 événements] Redouane Bougheraba - Mon Premier Spectacle - Tournée des Zénith | 2026-12"
+      "chars": 8213,
+      "preview": "[JSON-LD · 25 événements] Nino Arial - Pas Comme Eux - Tournée | 2027-05-27 | Sud de France Arena, P"
     },
     {
       "name": "JDS Humour Nîmes",
@@ -253,7 +253,7 @@
       "url": "https://garage-comedy.com/",
       "method": "texte",
       "items": 0,
-      "chars": 3029,
+      "chars": 3028,
       "preview": "Garage Comedy Club | Comedy Club et stand-up à Marseille Retrouvez chaque semaine notre programmatio"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3687,
+      "chars": 3881,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5748,
+      "chars": 6302,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3656,
+      "chars": 3954,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 171673
+    "total_chars": 171857
   },
-  "timestamp": "2026-12-18T11:56:48Z"
+  "timestamp": "2026-12-19T11:27:35Z"
 }

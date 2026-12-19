@@ -1,35 +1,9 @@
 {
-  "timestamp": "2026-12-18T11:56:48Z",
+  "timestamp": "2026-12-19T11:27:35Z",
   "model": "claude-haiku-4-5",
   "last_fresh_date": "2026-12-16",
-  "events_count": 103,
+  "events_count": 101,
   "events": [
-    {
-      "date": "2026-12-18",
-      "titre": "Vérino - Rodéo",
-      "cat": "humour",
-      "lieu": "Zénith Sud, Montpellier",
-      "note": "Nouveau spectacle d'humour",
-      "fils": false,
-      "stars": 1,
-      "section": "humour",
-      "url": "https://www.jds.fr/montpellier/spectacles/humour/verino-rodeo-tournee-1889566_A",
-      "gratuit": false,
-      "groupe": ""
-    },
-    {
-      "date": "2026-12-18",
-      "titre": "Bêtes de sexe",
-      "cat": "humour",
-      "lieu": "La Comédie de Nimes, Nîmes",
-      "note": "Conférence dérapante - sexualité des animaux",
-      "fils": false,
-      "stars": 1,
-      "section": "humour",
-      "url": "https://www.jds.fr/nimes/spectacles/humour/betes-de-sexe-1820091_A",
-      "gratuit": false,
-      "groupe": ""
-    },
     {
       "date": "2026-12-19",
       "titre": "Parade de Noël à Sète",
