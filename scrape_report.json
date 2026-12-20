@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5931,
+      "chars": 6065,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5538,
+      "chars": 5580,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8924,
+      "chars": 8945,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6561,
-      "preview": "[RSS · 20 items] Concert de Noël, chorale « La Marsilia » | Sat, 19 Dec 2026 | https://34.agendacult"
+      "chars": 6934,
+      "preview": "[RSS · 20 items] Hercule, Le destin d'un héros | Sun, 20 Dec 2026 | https://34.agendaculturel.fr/the"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7052,
+      "chars": 7061,
       "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 15 Dec 2026 | https://30.agendacultu"
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6654,
+      "chars": 6786,
       "preview": "[RSS · 20 items] Pierrick Sorin, Malices et simulacres | Sat, 19 Dec 2026 | https://13.agendaculture"
     },
     {
@@ -53,16 +53,16 @@
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 629,
+      "chars": 522,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
       "name": "IciSète",
       "url": "https://icisete.fr/",
-      "method": "RSS",
-      "items": 5,
-      "chars": 1957,
-      "preview": "[RSS · 5 items] Parking du Canal à Sète : fermeture pour travaux du 1er janvier au 8 février | Fri, "
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -85,7 +85,7 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 322,
+      "chars": 215,
       "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... DÉPLACÉ AU ZÉNITH"
     },
     {
@@ -139,10 +139,10 @@
     {
       "name": "Paloma Nîmes",
       "url": "https://paloma-nimes.fr/agenda/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 3945,
-      "preview": "[RSS · 10 items] GIVE IT TO ME – LA PLAYLIST POUR SE METTRE DANS L’AMBIANCE DE LA PALOMA PAPOTE AVEC"
+      "method": "erreur",
+      "items": 0,
+      "chars": 10,
+      "preview": "[HTTP 503]"
     },
     {
       "name": "Festival de Nîmes",
@@ -155,26 +155,26 @@
     {
       "name": "Théâtre de Nîmes",
       "url": "https://theatredenimes.com/programme/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 2993,
-      "preview": "[RSS · 10 items] Dimitri Chamblas & Boris Charmatz | Thu, 04 Jun 2026 | https://theatredenimes.com/s"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "Le Silo Marseille",
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5224,
+      "chars": 5269,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 234,
-      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal BALLET ET MUSIQ"
+      "chars": 19,
+      "preview": "[Timeout après 10s]"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -307,10 +307,10 @@
     {
       "name": "Latinamap Festivals Été",
       "url": "https://latinamap.eu/festival-europe/festival-ete/",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 12000,
-      "preview": "Festival été 2026 : programmation latino juin, juillet, août Festival de l'été 2025 Danse de l'été l"
+      "chars": 32,
+      "preview": "[Indisponible : ConnectionError]"
     },
     {
       "name": "Jazz à Sète",
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3881,
+      "chars": 3705,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 6302,
+      "chars": 5624,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,27 +365,27 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3954,
+      "chars": 3711,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
       "name": "Arènes de Béziers Feria 2026",
       "url": "https://www.arenes-beziers.com/ferias-2026/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 2059,
-      "preview": "[RSS · 10 items] TENDIDO JEUNE – TOUTE LA TEMPORADA POUR 60€ SEULEMENT ! | Tue, 15 Dec 2026 | https:"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     }
   ],
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 14,
+    "sources_rss": 10,
     "sources_jsonld": 4,
-    "sources_text": 27,
-    "sources_erreur": 2,
-    "total_items_structured": 222,
-    "total_chars": 171857
+    "sources_text": 28,
+    "sources_erreur": 5,
+    "total_items_structured": 187,
+    "total_chars": 148469
   },
-  "timestamp": "2026-12-19T11:27:35Z"
+  "timestamp": "2026-12-20T11:36:12Z"
 }

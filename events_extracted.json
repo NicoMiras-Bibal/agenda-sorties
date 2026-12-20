@@ -1,35 +1,9 @@
 {
-  "timestamp": "2026-12-19T11:27:35Z",
+  "timestamp": "2026-12-20T11:36:12Z",
   "model": "claude-haiku-4-5",
   "last_fresh_date": "2026-12-16",
-  "events_count": 101,
+  "events_count": 99,
   "events": [
-    {
-      "date": "2026-12-19",
-      "titre": "Parade de Noël à Sète",
-      "cat": "festival",
-      "lieu": "Sète",
-      "note": "Parade lumineuse 70 artistes, 17h30",
-      "fils": true,
-      "stars": 1,
-      "section": "concerts",
-      "url": "https://icisete.fr/parade-de-noel-a-sete-le-19-decembre-parcours-3-arrets-et-circulation/",
-      "gratuit": true,
-      "groupe": ""
-    },
-    {
-      "date": "2026-12-19",
-      "titre": "OM Stadium Tour - Expérience immersive",
-      "cat": "activite",
-      "lieu": "Stade CEPAC Vélodrome, Marseille",
-      "note": "Coulisses du stade historique OM",
-      "fils": false,
-      "stars": 1,
-      "section": "expos",
-      "url": "https://www.jds.fr/marseille/sorties-loisirs-activites/visites-guidees/om-stadium-tour-visites-guidees-1899784_A",
-      "gratuit": false,
-      "groupe": ""
-    },
     {
       "date": "2026-12-24",
       "titre": "Le coloc de trop",
