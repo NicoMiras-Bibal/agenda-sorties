@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6065,
+      "chars": 6158,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5580,
+      "chars": 5669,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8945,
+      "chars": 8824,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6934,
-      "preview": "[RSS · 20 items] Hercule, Le destin d'un héros | Sun, 20 Dec 2026 | https://34.agendaculturel.fr/the"
+      "chars": 6733,
+      "preview": "[RSS · 20 items] Marché de Noël de Castelnau-le-Lez | Sat, 19 Dec 2026 | https://34.agendaculturel.f"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7061,
+      "chars": 7188,
       "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 15 Dec 2026 | https://30.agendacultu"
     },
     {
@@ -45,24 +45,24 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6786,
-      "preview": "[RSS · 20 items] Pierrick Sorin, Malices et simulacres | Sat, 19 Dec 2026 | https://13.agendaculture"
+      "chars": 6657,
+      "preview": "[RSS · 20 items] Exposition inaugurale de l'Atelier des Cardeurs | Mon, 21 Dec 2026 | https://13.age"
     },
     {
       "name": "Montpellier Events",
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 522,
+      "chars": 480,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
       "name": "IciSète",
       "url": "https://icisete.fr/",
-      "method": "texte",
-      "items": 0,
-      "chars": 98,
-      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
+      "method": "RSS",
+      "items": 5,
+      "chars": 1957,
+      "preview": "[RSS · 5 items] Marché du vendredi à Sète : annulé le 25 décembre et le 1er janvier | Mon, 21 Dec 20"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -85,8 +85,8 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 215,
-      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... DÉPLACÉ AU ZÉNITH"
+      "chars": 173,
+      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... REPORTÉ à UNE DAT"
     },
     {
       "name": "Victoire 2 Saint-Jean-de-Védas",
@@ -139,10 +139,10 @@
     {
       "name": "Paloma Nîmes",
       "url": "https://paloma-nimes.fr/agenda/",
-      "method": "erreur",
-      "items": 0,
-      "chars": 10,
-      "preview": "[HTTP 503]"
+      "method": "RSS",
+      "items": 10,
+      "chars": 3945,
+      "preview": "[RSS · 10 items] GIVE IT TO ME – LA PLAYLIST POUR SE METTRE DANS L’AMBIANCE DE LA PALOMA PAPOTE AVEC"
     },
     {
       "name": "Festival de Nîmes",
@@ -155,10 +155,10 @@
     {
       "name": "Théâtre de Nîmes",
       "url": "https://theatredenimes.com/programme/",
-      "method": "texte",
-      "items": 0,
-      "chars": 98,
-      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
+      "method": "RSS",
+      "items": 10,
+      "chars": 2993,
+      "preview": "[RSS · 10 items] Dimitri Chamblas & Boris Charmatz | Thu, 04 Jun 2026 | https://theatredenimes.com/s"
     },
     {
       "name": "Le Silo Marseille",
@@ -171,10 +171,10 @@
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 19,
-      "preview": "[Timeout après 10s]"
+      "chars": 206,
+      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal MONTE-CRISTO (A"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8018,
+      "chars": 8136,
       "preview": "[JSON-LD · 25 événements] Anthony Joubert - le Diner de Cons | 2027-01-17 | Vergeze Espace, Vergèze "
     },
     {
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2899,
-      "preview": "[RSS · 10 items] MERYEM BENOUA | Fri, 18 Dec 2026 | https://adamconcerts.com/meryem-benoua-4-67110/ "
+      "chars": 2879,
+      "preview": "[RSS · 10 items] PAUL TAYLOR | Mon, 21 Dec 2026 | https://adamconcerts.com/paul-taylor-2-67136/ | Sa"
     },
     {
       "name": "Marseille Comedy Club",
@@ -259,17 +259,17 @@
     {
       "name": "Comédie Club Vieux Port Marseille",
       "url": "https://comedieclubvieuxport.com/",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 4316,
-      "preview": "Comedie Club Vieux Port | Plateaux d'humour, stand-up à Marseille Comedie Club – Vieux Port FAMILLES"
+      "chars": 10,
+      "preview": "[HTTP 503]"
     },
     {
       "name": "Temple de la Danse Montpellier",
       "url": "https://templededanse.com/soirees-temple-de-la-danse-montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 2257,
+      "chars": 2782,
       "preview": "Le Temple — bistro, bar dansant & école de danse à Lattes 260 rue du Puech Radier · Lattes On y dîne"
     },
     {
@@ -307,10 +307,10 @@
     {
       "name": "Latinamap Festivals Été",
       "url": "https://latinamap.eu/festival-europe/festival-ete/",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 32,
-      "preview": "[Indisponible : ConnectionError]"
+      "chars": 12000,
+      "preview": "Festival été 2026 : programmation latino juin, juillet, août Festival de l'été 2025 Danse de l'été l"
     },
     {
       "name": "Jazz à Sète",
@@ -341,7 +341,7 @@
       "url": "https://www.citizenkid.com/montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 3747,
+      "chars": 3866,
       "preview": "Sortie enfant Montpellier, sélection d’activités et de sorties en famille sur Montpellier avec Citiz"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3705,
+      "chars": 3610,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -365,27 +365,27 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3711,
+      "chars": 3410,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
       "name": "Arènes de Béziers Feria 2026",
       "url": "https://www.arenes-beziers.com/ferias-2026/",
-      "method": "texte",
-      "items": 0,
-      "chars": 98,
-      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
+      "method": "RSS",
+      "items": 10,
+      "chars": 2059,
+      "preview": "[RSS · 10 items] TENDIDO JEUNE – TOUTE LA TEMPORADA POUR 60€ SEULEMENT ! | Tue, 15 Dec 2026 | https:"
     }
   ],
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 10,
+    "sources_rss": 14,
     "sources_jsonld": 4,
-    "sources_text": 28,
-    "sources_erreur": 5,
-    "total_items_structured": 187,
-    "total_chars": 148469
+    "sources_text": 26,
+    "sources_erreur": 3,
+    "total_items_structured": 222,
+    "total_chars": 167088
   },
-  "timestamp": "2026-12-20T11:36:12Z"
+  "timestamp": "2026-12-21T14:09:13Z"
 }
