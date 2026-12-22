@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6158,
+      "chars": 6116,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5669,
+      "chars": 5586,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8824,
+      "chars": 8895,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,23 +29,23 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6733,
-      "preview": "[RSS · 20 items] Marché de Noël de Castelnau-le-Lez | Sat, 19 Dec 2026 | https://34.agendaculturel.f"
+      "chars": 6746,
+      "preview": "[RSS · 20 items] Village de Noël 2026 | Tue, 22 Dec 2026 | https://34.agendaculturel.fr/festival/vil"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7188,
-      "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 15 Dec 2026 | https://30.agendacultu"
+      "chars": 7185,
+      "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 22 Dec 2026 | https://30.agendacultu"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6657,
+      "chars": 6599,
       "preview": "[RSS · 20 items] Exposition inaugurale de l'Atelier des Cardeurs | Mon, 21 Dec 2026 | https://13.age"
     },
     {
@@ -53,7 +53,7 @@
       "url": "https://www.montpellier-events.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 480,
+      "chars": 510,
       "preview": "L'agenda et la programmation - Montpellier Events Retrouvez ici toute la programmation du Rechercher"
     },
     {
@@ -85,8 +85,8 @@
       "url": "https://www.corum-montpellier.com/fr/agenda",
       "method": "texte",
       "items": 0,
-      "chars": 173,
-      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... REPORTÉ à UNE DAT"
+      "chars": 203,
+      "preview": "L'agenda et la programmation - Corum Montpellier Nom d'artiste, spectacle, etc ... REPORTÉ LE 10/10/"
     },
     {
       "name": "Victoire 2 Saint-Jean-de-Védas",
@@ -165,7 +165,7 @@
       "url": "https://www.cepacsilo-marseille.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 5269,
+      "chars": 5227,
       "preview": "Cepac Silo - Marseille | Site officiel Cepac Silo – Site officiel | Billetterie concerts & spectacle"
     },
     {
@@ -181,8 +181,8 @@
       "url": "https://www.lafriche.org/temps-forts/",
       "method": "RSS",
       "items": 10,
-      "chars": 3169,
-      "preview": "[RSS · 10 items] Résister au travail | Mon, 30 Nov 2026 | https://www.lafriche.org/magazine/resistez"
+      "chars": 3303,
+      "preview": "[RSS · 10 items] Des livres à offrir, des idées à faire circuler | Fri, 18 Dec 2026 | https://www.la"
     },
     {
       "name": "Le Moulin Marseille",
@@ -237,8 +237,8 @@
       "url": "https://adamconcerts.com/programmation/theatre-humour/",
       "method": "RSS",
       "items": 10,
-      "chars": 2879,
-      "preview": "[RSS · 10 items] PAUL TAYLOR | Mon, 21 Dec 2026 | https://adamconcerts.com/paul-taylor-2-67136/ | Sa"
+      "chars": 2883,
+      "preview": "[RSS · 10 items] AKIM OMIRI | Tue, 22 Dec 2026 | https://adamconcerts.com/akim-omiri-67175/ | Après "
     },
     {
       "name": "Marseille Comedy Club",
@@ -259,10 +259,10 @@
     {
       "name": "Comédie Club Vieux Port Marseille",
       "url": "https://comedieclubvieuxport.com/",
-      "method": "erreur",
+      "method": "texte",
       "items": 0,
-      "chars": 10,
-      "preview": "[HTTP 503]"
+      "chars": 4316,
+      "preview": "Comedie Club Vieux Port | Plateaux d'humour, stand-up à Marseille Comedie Club – Vieux Port FAMILLES"
     },
     {
       "name": "Temple de la Danse Montpellier",
@@ -301,7 +301,7 @@
       "url": "https://tempolatino.com/en/",
       "method": "texte",
       "items": 0,
-      "chars": 1573,
+      "chars": 1589,
       "preview": "Tempo Latino Festival - 1st European Afro-Cuban Latin Music Festival. Salsa - Vic-Fezensac Gers Occi"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5624,
+      "chars": 5739,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3410,
+      "chars": 3561,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -382,10 +382,10 @@
     "sources_skip": 0,
     "sources_rss": 14,
     "sources_jsonld": 4,
-    "sources_text": 26,
-    "sources_erreur": 3,
+    "sources_text": 27,
+    "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 167088
+    "total_chars": 171730
   },
-  "timestamp": "2026-12-21T14:09:13Z"
+  "timestamp": "2026-12-22T13:26:30Z"
 }
