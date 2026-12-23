@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6116,
+      "chars": 6143,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8895,
+      "chars": 8919,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6746,
-      "preview": "[RSS · 20 items] Village de Noël 2026 | Tue, 22 Dec 2026 | https://34.agendaculturel.fr/festival/vil"
+      "chars": 6613,
+      "preview": "[RSS · 20 items] Léa, Nora et l'étoile cachée | Wed, 23 Dec 2026 | https://34.agendaculturel.fr/jeun"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7185,
-      "preview": "[RSS · 20 items] Spectacles de Noël aux Salles-du-Gardon | Tue, 22 Dec 2026 | https://30.agendacultu"
+      "chars": 7137,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Tue, 22 Dec 2026 | https://30.agendac"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6599,
-      "preview": "[RSS · 20 items] Exposition inaugurale de l'Atelier des Cardeurs | Mon, 21 Dec 2026 | https://13.age"
+      "chars": 6426,
+      "preview": "[RSS · 20 items] Ail | Wed, 23 Dec 2026 | https://13.agendaculturel.fr/exposition/aix-en-provence/ai"
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1957,
-      "preview": "[RSS · 5 items] Marché du vendredi à Sète : annulé le 25 décembre et le 1er janvier | Mon, 21 Dec 20"
+      "chars": 1954,
+      "preview": "[RSS · 5 items] Étang de Thau : pas d’huîtres de la lagune pour Noël, la fermeture maintenue | Tue, "
     },
     {
       "name": "EscapadesLR Hérault",
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda mar. 16 févr. de 18h30 à 20h00 Tous les mardis de 18h30 à 20h00 Ici on danse"
+      "preview": "Halle Tropisme - Agenda Tous les mercredis à 18h30 Linkee - distribution de paniers alimentaires pou"
     },
     {
       "name": "Paloma Nîmes",
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8136,
+      "chars": 8094,
       "preview": "[JSON-LD · 25 événements] Anthony Joubert - le Diner de Cons | 2027-01-17 | Vergeze Espace, Vergèze "
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5739,
+      "chars": 5190,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3561,
+      "chars": 2900,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 171730
+    "total_chars": 170172
   },
-  "timestamp": "2026-12-22T13:26:30Z"
+  "timestamp": "2026-12-23T13:02:58Z"
 }
