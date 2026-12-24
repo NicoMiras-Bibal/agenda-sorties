@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6143,
+      "chars": 6181,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5586,
+      "chars": 5602,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8919,
+      "chars": 9408,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6613,
-      "preview": "[RSS · 20 items] Léa, Nora et l'étoile cachée | Wed, 23 Dec 2026 | https://34.agendaculturel.fr/jeun"
+      "chars": 6874,
+      "preview": "[RSS · 20 items] Exposition La fin n'existe pas de Vinny Murano | Thu, 24 Dec 2026 | https://34.agen"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7137,
+      "chars": 7113,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Tue, 22 Dec 2026 | https://30.agendac"
     },
     {
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6426,
-      "preview": "[RSS · 20 items] Ail | Wed, 23 Dec 2026 | https://13.agendaculturel.fr/exposition/aix-en-provence/ai"
+      "chars": 6455,
+      "preview": "[RSS · 20 items] Visiblement invisible | Thu, 24 Dec 2026 | https://13.agendaculturel.fr/exposition/"
     },
     {
       "name": "Montpellier Events",
@@ -269,7 +269,7 @@
       "url": "https://templededanse.com/soirees-temple-de-la-danse-montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 2782,
+      "chars": 2762,
       "preview": "Le Temple — bistro, bar dansant & école de danse à Lattes 260 rue du Puech Radier · Lattes On y dîne"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5190,
+      "chars": 4937,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 2900,
+      "chars": 2913,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 170172
+    "total_chars": 170721
   },
-  "timestamp": "2026-12-23T13:02:58Z"
+  "timestamp": "2026-12-24T13:11:43Z"
 }
