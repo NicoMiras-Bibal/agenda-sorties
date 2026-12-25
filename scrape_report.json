@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6181,
+      "chars": 6137,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5602,
+      "chars": 5582,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9408,
+      "chars": 9235,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6874,
-      "preview": "[RSS · 20 items] Exposition La fin n'existe pas de Vinny Murano | Thu, 24 Dec 2026 | https://34.agen"
+      "chars": 6695,
+      "preview": "[RSS · 20 items] 28e crèche géante languedocienne | Fri, 25 Dec 2026 | https://34.agendaculturel.fr/"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7113,
+      "chars": 7104,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Tue, 22 Dec 2026 | https://30.agendac"
     },
     {
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6455,
-      "preview": "[RSS · 20 items] Visiblement invisible | Thu, 24 Dec 2026 | https://13.agendaculturel.fr/exposition/"
+      "chars": 6491,
+      "preview": "[RSS · 20 items] Mission Byblos. Photographies anciennes | Thu, 24 Dec 2026 | https://13.agendacultu"
     },
     {
       "name": "Montpellier Events",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 4937,
+      "chars": 4768,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 2913,
+      "chars": 3198,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 170721
+    "total_chars": 170448
   },
-  "timestamp": "2026-12-24T13:11:43Z"
+  "timestamp": "2026-12-25T13:00:07Z"
 }
