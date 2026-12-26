@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6137,
+      "chars": 6065,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5582,
+      "chars": 5534,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9235,
+      "chars": 8989,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6695,
-      "preview": "[RSS · 20 items] 28e crèche géante languedocienne | Fri, 25 Dec 2026 | https://34.agendaculturel.fr/"
+      "chars": 6742,
+      "preview": "[RSS · 20 items] Exposition Écailles et chlorophylles | Fri, 25 Dec 2026 | https://34.agendaculturel"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7104,
+      "chars": 7113,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Tue, 22 Dec 2026 | https://30.agendac"
     },
     {
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6491,
-      "preview": "[RSS · 20 items] Mission Byblos. Photographies anciennes | Thu, 24 Dec 2026 | https://13.agendacultu"
+      "chars": 6399,
+      "preview": "[RSS · 20 items] Exposition - La responsabilité des rêves | Thu, 24 Dec 2026 | https://13.agendacult"
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1954,
-      "preview": "[RSS · 5 items] Étang de Thau : pas d’huîtres de la lagune pour Noël, la fermeture maintenue | Tue, "
+      "chars": 1963,
+      "preview": "[RSS · 5 items] Poussan : où déposer votre sapin de Noël jusqu’au 15 janvier (4 points) | Sat, 26 De"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -269,7 +269,7 @@
       "url": "https://templededanse.com/soirees-temple-de-la-danse-montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 2762,
+      "chars": 2896,
       "preview": "Le Temple — bistro, bar dansant & école de danse à Lattes 260 rue du Puech Radier · Lattes On y dîne"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 4768,
+      "chars": 4937,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 170448
+    "total_chars": 170358
   },
-  "timestamp": "2026-12-25T13:00:07Z"
+  "timestamp": "2026-12-26T12:22:55Z"
 }
