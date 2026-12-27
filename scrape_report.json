@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 8989,
+      "chars": 9049,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6742,
-      "preview": "[RSS · 20 items] Exposition Écailles et chlorophylles | Fri, 25 Dec 2026 | https://34.agendaculturel"
+      "chars": 6700,
+      "preview": "[RSS · 20 items] Exposition Requiem pour pianos, Romain Thiery | Sat, 26 Dec 2026 | https://34.agend"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 7113,
+      "chars": 6999,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Tue, 22 Dec 2026 | https://30.agendac"
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6399,
+      "chars": 6380,
       "preview": "[RSS · 20 items] Exposition - La responsabilité des rêves | Thu, 24 Dec 2026 | https://13.agendacult"
     },
     {
@@ -341,7 +341,7 @@
       "url": "https://www.citizenkid.com/montpellier",
       "method": "texte",
       "items": 0,
-      "chars": 3866,
+      "chars": 3827,
       "preview": "Sortie enfant Montpellier, sélection d’activités et de sorties en famille sur Montpellier avec Citiz"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3610,
+      "chars": 3800,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 4937,
+      "chars": 4749,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3198,
+      "chars": 3529,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 170358
+    "total_chars": 170537
   },
-  "timestamp": "2026-12-26T12:22:55Z"
+  "timestamp": "2026-12-27T12:37:49Z"
 }
