@@ -1,22 +1,9 @@
 {
-  "timestamp": "2026-12-27T12:37:49Z",
+  "timestamp": "2026-12-28T15:30:28Z",
   "model": "claude-haiku-4-5",
   "last_fresh_date": "2026-12-16",
-  "events_count": 98,
+  "events_count": 97,
   "events": [
-    {
-      "date": "2026-12-27",
-      "titre": "Marché de Noël de Montpellier",
-      "cat": "festival",
-      "lieu": "Promenade du Peyrou, Montpellier",
-      "note": "Du 27 nov au 30 déc 2026 - commerçants et artisans",
-      "fils": true,
-      "stars": 2,
-      "section": "concerts",
-      "url": "https://www.jds.fr/montpellier/sorties-loisirs-activites/marches-foires-salon/marche-de-noel-de-montpellier-1900479_A",
-      "gratuit": true,
-      "groupe": ""
-    },
     {
       "date": "2026-12-31",
       "titre": "Mes Applis, Mes Amours, Mes Emmerdes",
