@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6167,
+      "chars": 6143,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5581,
+      "chars": 5586,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9247,
+      "chars": 9288,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,8 +29,8 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6809,
-      "preview": "[RSS · 20 items] Hommage à Mahmoud Darwich, œuvres d'Ernest Pignon-Ernest | Mon, 28 Dec 2026 | https"
+      "chars": 6864,
+      "preview": "[RSS · 20 items] Le bureau des monstres | Tue, 29 Dec 2026 | https://34.agendaculturel.fr/jeune-publ"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6463,
-      "preview": "[RSS · 20 items] La crèche traditionnelle provençale | Mon, 28 Dec 2026 | https://13.agendaculturel."
+      "chars": 6417,
+      "preview": "[RSS · 20 items] Récital de Noël par le pianiste Fabrice Eulry | Tue, 29 Dec 2026 | https://13.agend"
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1962,
-      "preview": "[RSS · 5 items] Quai Général-Durand à Sète : circulation interdite du 4 janvier au 5 février | Mon, "
+      "chars": 1951,
+      "preview": "[RSS · 5 items] Sapins de Noël : points de collecte des 14 communes jusqu’au 15 janvier | Mon, 28 De"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -173,7 +173,7 @@
       "url": "https://dome.marseille.fr/programmation",
       "method": "texte",
       "items": 0,
-      "chars": 206,
+      "chars": 243,
       "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal MONTE-CRISTO (A"
     },
     {
@@ -349,7 +349,7 @@
       "url": "https://montpellier-nimes.kidiklik.fr/",
       "method": "texte",
       "items": 0,
-      "chars": 3698,
+      "chars": 3647,
       "preview": "Le meilleur des sorties pour enfants - Montpellier à Nîmes - Kidiklik Sorry, you need to enable Java"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5376,
+      "chars": 6097,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 27,
     "sources_erreur": 2,
     "total_items_structured": 222,
-    "total_chars": 171288
+    "total_chars": 172015
   },
-  "timestamp": "2026-12-28T15:30:28Z"
+  "timestamp": "2026-12-29T14:29:52Z"
 }
