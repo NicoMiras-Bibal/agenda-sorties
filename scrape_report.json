@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9288,
+      "chars": 9272,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6864,
-      "preview": "[RSS · 20 items] Le bureau des monstres | Tue, 29 Dec 2026 | https://34.agendaculturel.fr/jeune-publ"
+      "chars": 6895,
+      "preview": "[RSS · 20 items] L'illusion conjugale | Wed, 30 Dec 2026 | https://34.agendaculturel.fr/theatre/mont"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6888,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Tue, 22 Dec 2026 | https://30.agendac"
+      "chars": 6994,
+      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Wed, 30 Dec 2026 | https://30.agendac"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6417,
-      "preview": "[RSS · 20 items] Récital de Noël par le pianiste Fabrice Eulry | Tue, 29 Dec 2026 | https://13.agend"
+      "chars": 6489,
+      "preview": "[RSS · 20 items] La crèche traditionnelle provençale | Mon, 28 Dec 2026 | https://13.agendaculturel."
     },
     {
       "name": "Montpellier Events",
@@ -61,8 +61,8 @@
       "url": "https://icisete.fr/",
       "method": "RSS",
       "items": 5,
-      "chars": 1951,
-      "preview": "[RSS · 5 items] Sapins de Noël : points de collecte des 14 communes jusqu’au 15 janvier | Mon, 28 De"
+      "chars": 1964,
+      "preview": "[RSS · 5 items] Bus à Sète : derniers départs le 31 décembre, aucun service le 1er janvier | Wed, 30"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda mar. 16 févr. de 18h30 à 20h00 Tous les mardis de 18h30 à 20h00 Ici on danse"
+      "preview": "Halle Tropisme - Agenda Tous les mercredis à 18h30 Linkee - distribution de paniers alimentaires pou"
     },
     {
       "name": "Paloma Nîmes",
@@ -259,10 +259,10 @@
     {
       "name": "Comédie Club Vieux Port Marseille",
       "url": "https://comedieclubvieuxport.com/",
-      "method": "texte",
-      "items": 0,
-      "chars": 4316,
-      "preview": "Comedie Club Vieux Port | Plateaux d'humour, stand-up à Marseille Comedie Club – Vieux Port FAMILLES"
+      "method": "JSON-LD",
+      "items": 1,
+      "chars": 84,
+      "preview": "[JSON-LD · 1 événements] Comédie Club Vieux Port | https://comedieclubvieuxport.com/"
     },
     {
       "name": "Temple de la Danse Montpellier",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 6097,
+      "chars": 5912,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3244,
+      "chars": 3612,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -381,11 +381,11 @@
     "sources_total": 47,
     "sources_skip": 0,
     "sources_rss": 14,
-    "sources_jsonld": 4,
-    "sources_text": 27,
+    "sources_jsonld": 5,
+    "sources_text": 26,
     "sources_erreur": 2,
-    "total_items_structured": 222,
-    "total_chars": 172015
+    "total_items_structured": 223,
+    "total_chars": 168172
   },
-  "timestamp": "2026-12-29T14:29:52Z"
+  "timestamp": "2026-12-30T13:38:02Z"
 }
