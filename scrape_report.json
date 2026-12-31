@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6143,
+      "chars": 6295,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5586,
+      "chars": 5594,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9272,
+      "chars": 9468,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,15 +29,15 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6895,
-      "preview": "[RSS · 20 items] L'illusion conjugale | Wed, 30 Dec 2026 | https://34.agendaculturel.fr/theatre/mont"
+      "chars": 6890,
+      "preview": "[RSS · 20 items] Le bureau des monstres | Thu, 31 Dec 2026 | https://34.agendaculturel.fr/jeune-publ"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6994,
+      "chars": 6958,
       "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Wed, 30 Dec 2026 | https://30.agendac"
     },
     {
@@ -45,8 +45,8 @@
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6489,
-      "preview": "[RSS · 20 items] La crèche traditionnelle provençale | Mon, 28 Dec 2026 | https://13.agendaculturel."
+      "chars": 6433,
+      "preview": "[RSS · 20 items] A Very Molotov New Year | Thu, 31 Dec 2026 | https://13.agendaculturel.fr/concert/m"
     },
     {
       "name": "Montpellier Events",
@@ -134,7 +134,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Halle Tropisme - Agenda Tous les mercredis à 18h30 Linkee - distribution de paniers alimentaires pou"
+      "preview": "Halle Tropisme - Agenda mar. 16 févr. de 18h30 à 20h00 Tous les mardis de 18h30 à 20h00 Ici on danse"
     },
     {
       "name": "Paloma Nîmes",
@@ -181,7 +181,7 @@
       "url": "https://www.lafriche.org/temps-forts/",
       "method": "RSS",
       "items": 10,
-      "chars": 3303,
+      "chars": 3285,
       "preview": "[RSS · 10 items] Des livres à offrir, des idées à faire circuler | Fri, 18 Dec 2026 | https://www.la"
     },
     {
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5912,
+      "chars": 5627,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3612,
+      "chars": 3590,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
@@ -385,7 +385,7 @@
     "sources_text": 26,
     "sources_erreur": 2,
     "total_items_structured": 223,
-    "total_chars": 168172
+    "total_chars": 168106
   },
-  "timestamp": "2026-12-30T13:38:02Z"
+  "timestamp": "2026-12-31T13:51:53Z"
 }

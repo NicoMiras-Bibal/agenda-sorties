@@ -1,21 +1,21 @@
-[generate.py] 2026-12-30
+[generate.py] 2026-12-31
 Lecture agenda-config.md...
   29 événements manuels
 /home/runner/work/agenda-sorties/agenda-sorties/generate.py:346: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   ts = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 Scraping des sources...
   [1/47] Scraping : JDS Montpellier
-    → texte, 6143 chars
+    → texte, 6295 chars
   [2/47] Scraping : JDS Nîmes
-    → texte, 5586 chars
+    → texte, 5594 chars
   [3/47] Scraping : JDS Marseille
-    → texte, 9272 chars
+    → texte, 9468 chars
   [4/47] Scraping : Agenda Culturel 34 Montpellier
-    → RSS, 6895 chars, 20 items
+    → RSS, 6890 chars, 20 items
   [5/47] Scraping : Agenda Culturel 30 Nîmes
-    → RSS, 6994 chars, 20 items
+    → RSS, 6958 chars, 20 items
   [6/47] Scraping : Agenda Culturel 13 Marseille
-    → RSS, 6489 chars, 20 items
+    → RSS, 6433 chars, 20 items
   [7/47] Scraping : Montpellier Events
     → texte, 510 chars
   [8/47] Scraping : IciSète
@@ -49,7 +49,7 @@ Scraping des sources...
   [22/47] Scraping : Le Dôme Marseille
     → texte, 243 chars
   [23/47] Scraping : La Friche Belle de Mai
-    → RSS, 3303 chars, 10 items
+    → RSS, 3285 chars, 10 items
   [24/47] Scraping : Le Moulin Marseille
     → texte, 147 chars
   [25/47] Scraping : Théâtre de la Mer Sète
@@ -93,9 +93,9 @@ Scraping des sources...
   [44/47] Scraping : Kidiklik Montpellier-Nîmes
     → texte, 3647 chars
   [45/47] Scraping : AlloCiné Pathé Odysseum
-    → texte, 5912 chars
+    → texte, 5627 chars
   [46/47] Scraping : AlloCiné Mégarama Saint-Gély
-    → texte, 3612 chars
+    → texte, 3590 chars
   [47/47] Scraping : Arènes de Béziers Feria 2026
     → RSS, 2059 chars, 10 items
 Sauvegarde scrape_report.json...
@@ -136,13 +136,13 @@ Recherches Gemini Search (couche 3)...
   [Gemini 15/15] Films cinéma Pathé Odysseum
     → Erreur : ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-
   Gemini non disponible — pipeline continue avec scrape seul
-  Scrape tronqué : 171878 → 110000 chars
+  Scrape tronqué : 171812 → 110000 chars
   Contenu total Claude : 110000 chars (scrape seul)
 Conversion événements manuels...
   0 événements confirmés (agenda-config.md)
 Extraction nouveaux événements depuis le scrape + Gemini (claude-haiku-4-5)...
-  [Claude ERREUR API] BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiY1NutBm5RrmN86zE3Mv, path: /v1/messages, type: invalid_request_error)
-  ERREUR extraction scrape : 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiY1NutBm5RrmN86zE3Mv, path: /v1/messages, type: invalid_request_error)
+  [Claude ERREUR API] BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZvFjwNuW3h2n4mphitZ, path: /v1/messages, type: invalid_request_error)
+  ERREUR extraction scrape : 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZvFjwNuW3h2n4mphitZ, path: /v1/messages, type: invalid_request_error)
   Fallback run précédent : 97 événements scrapés récupérés
   Filtre scrapés : -0 passés, -0 génériques, 0 cat. corrigées → 97 retenus
   Total : 97 événements (0 manuels + 97 scrapés)
