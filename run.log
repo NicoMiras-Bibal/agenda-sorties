@@ -1,25 +1,25 @@
-[generate.py] 2026-12-31
+[generate.py] 2027-01-01
 Lecture agenda-config.md...
   29 événements manuels
 /home/runner/work/agenda-sorties/agenda-sorties/generate.py:346: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   ts = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 Scraping des sources...
   [1/47] Scraping : JDS Montpellier
-    → texte, 6295 chars
+    → texte, 6229 chars
   [2/47] Scraping : JDS Nîmes
-    → texte, 5594 chars
+    → texte, 5580 chars
   [3/47] Scraping : JDS Marseille
-    → texte, 9468 chars
+    → texte, 9252 chars
   [4/47] Scraping : Agenda Culturel 34 Montpellier
-    → RSS, 6890 chars, 20 items
+    → RSS, 6873 chars, 20 items
   [5/47] Scraping : Agenda Culturel 30 Nîmes
-    → RSS, 6958 chars, 20 items
+    → RSS, 6630 chars, 20 items
   [6/47] Scraping : Agenda Culturel 13 Marseille
-    → RSS, 6433 chars, 20 items
+    → RSS, 6714 chars, 20 items
   [7/47] Scraping : Montpellier Events
     → texte, 510 chars
   [8/47] Scraping : IciSète
-    → RSS, 1964 chars, 5 items
+    → texte, 98 chars
   [9/47] Scraping : EscapadesLR Hérault
     → JSON-LD, 25 chars, 1 items
   [10/47] Scraping : Zénith Sud Montpellier
@@ -43,11 +43,11 @@ Scraping des sources...
   [19/47] Scraping : Festival de Nîmes
     → texte, 36 chars
   [20/47] Scraping : Théâtre de Nîmes
-    → RSS, 2993 chars, 10 items
+    → texte, 98 chars
   [21/47] Scraping : Le Silo Marseille
     → texte, 5227 chars
   [22/47] Scraping : Le Dôme Marseille
-    → texte, 243 chars
+    → erreur, 19 chars
   [23/47] Scraping : La Friche Belle de Mai
     → RSS, 3285 chars, 10 items
   [24/47] Scraping : Le Moulin Marseille
@@ -59,7 +59,7 @@ Scraping des sources...
   [27/47] Scraping : JDS Humour Montpellier
     → JSON-LD, 8213 chars, 25 items
   [28/47] Scraping : JDS Humour Nîmes
-    → JSON-LD, 8094 chars, 25 items
+    → JSON-LD, 8071 chars, 25 items
   [29/47] Scraping : Fnac Humour Montpellier
     → erreur, 19 chars
   [30/47] Scraping : Adam Concerts Humour
@@ -93,13 +93,13 @@ Scraping des sources...
   [44/47] Scraping : Kidiklik Montpellier-Nîmes
     → texte, 3647 chars
   [45/47] Scraping : AlloCiné Pathé Odysseum
-    → texte, 5627 chars
+    → texte, 5967 chars
   [46/47] Scraping : AlloCiné Mégarama Saint-Gély
-    → texte, 3590 chars
+    → texte, 3930 chars
   [47/47] Scraping : Arènes de Béziers Feria 2026
-    → RSS, 2059 chars, 10 items
+    → texte, 98 chars
 Sauvegarde scrape_report.json...
-  47 sources — RSS:14 JSON-LD:5 texte:26 skip:0 erreur:2 | 223 items structurés
+  47 sources — RSS:11 JSON-LD:5 texte:28 skip:0 erreur:3 | 198 items structurés
 Recherches Gemini Search (couche 3)...
   [Gemini] gemini-2.0-flash : modèle non disponible
   [Gemini] gemini-2.0-flash-lite : modèle non disponible
@@ -136,16 +136,16 @@ Recherches Gemini Search (couche 3)...
   [Gemini 15/15] Films cinéma Pathé Odysseum
     → Erreur : ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-
   Gemini non disponible — pipeline continue avec scrape seul
-  Scrape tronqué : 171812 → 110000 chars
+  Scrape tronqué : 165163 → 110000 chars
   Contenu total Claude : 110000 chars (scrape seul)
 Conversion événements manuels...
   0 événements confirmés (agenda-config.md)
 Extraction nouveaux événements depuis le scrape + Gemini (claude-haiku-4-5)...
-  [Claude ERREUR API] BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZvFjwNuW3h2n4mphitZ, path: /v1/messages, type: invalid_request_error)
-  ERREUR extraction scrape : 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZvFjwNuW3h2n4mphitZ, path: /v1/messages, type: invalid_request_error)
+  [Claude ERREUR API] BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibrrXPb9YUQQa5yLbrLK, path: /v1/messages, type: invalid_request_error)
+  ERREUR extraction scrape : 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibrrXPb9YUQQa5yLbrLK, path: /v1/messages, type: invalid_request_error)
   Fallback run précédent : 97 événements scrapés récupérés
-  Filtre scrapés : -0 passés, -0 génériques, 0 cat. corrigées → 97 retenus
-  Total : 97 événements (0 manuels + 97 scrapés)
+  Filtre scrapés : -2 passés, -0 génériques, 0 cat. corrigées → 95 retenus
+  Total : 95 événements (0 manuels + 95 scrapés)
 Sauvegarde events_extracted.json...
 Injection dans template2.html...
 index.html généré avec succès.

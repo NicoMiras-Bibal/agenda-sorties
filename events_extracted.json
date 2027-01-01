@@ -1,35 +1,9 @@
 {
-  "timestamp": "2026-12-31T13:51:53Z",
+  "timestamp": "2027-01-01T14:28:17Z",
   "model": "claude-haiku-4-5",
   "last_fresh_date": "2026-12-16",
-  "events_count": 97,
+  "events_count": 95,
   "events": [
-    {
-      "date": "2026-12-31",
-      "titre": "Mes Applis, Mes Amours, Mes Emmerdes",
-      "cat": "humour",
-      "lieu": "Domaine Hasta Luego, Nîmes",
-      "note": "Comédie décapante - 19h30",
-      "fils": false,
-      "stars": 1,
-      "section": "humour",
-      "url": "https://www.jds.fr/nimes/spectacles/humour/mes-applis-mes-amours-mes-emmerdes-tournee-1853803_A",
-      "gratuit": false,
-      "groupe": ""
-    },
-    {
-      "date": "2026-12-31",
-      "titre": "Un week-end sur deux et la moitié des vacances scolaires",
-      "cat": "humour",
-      "lieu": "La Comédie de Nimes, Nîmes",
-      "note": "Pièce sur la garde alternée",
-      "fils": false,
-      "stars": 1,
-      "section": "humour",
-      "url": "https://www.jds.fr/nimes/spectacles/humour/un-week-end-sur-deux-et-la-moitie-des-vacances-scolaires-1861041_A",
-      "gratuit": false,
-      "groupe": ""
-    },
     {
       "date": "2027-01-04",
       "titre": "LE LAC DES CYGNES - Imperial Heritage Ballet",

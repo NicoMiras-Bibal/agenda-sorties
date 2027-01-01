@@ -5,7 +5,7 @@
       "url": "https://www.jds.fr/montpellier/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 6295,
+      "chars": 6229,
       "preview": "Montpellier - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concer"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://www.jds.fr/nimes/agenda/",
       "method": "texte",
       "items": 0,
-      "chars": 5594,
+      "chars": 5580,
       "preview": "Nîmes - L’agenda des événements, spectacles, concerts et expos Concert, spectacle, etc. Concert, spe"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.jds.fr/marseille/",
       "method": "texte",
       "items": 0,
-      "chars": 9468,
+      "chars": 9252,
       "preview": "Que faire et visiter à Marseille : les meilleures idées sorties et loisirs près de chez vous Concert"
     },
     {
@@ -29,24 +29,24 @@
       "url": "https://34.agendaculturel.fr/agenda-culturel/montpellier/",
       "method": "RSS",
       "items": 20,
-      "chars": 6890,
-      "preview": "[RSS · 20 items] Le bureau des monstres | Thu, 31 Dec 2026 | https://34.agendaculturel.fr/jeune-publ"
+      "chars": 6873,
+      "preview": "[RSS · 20 items] Exposition Écailles et chlorophylles | Fri, 01 Jan 2027 | https://34.agendaculturel"
     },
     {
       "name": "Agenda Culturel 30 Nîmes",
       "url": "https://30.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6958,
-      "preview": "[RSS · 20 items] Spectacles de Noël à Saint-Sauveur-Camprieu | Wed, 30 Dec 2026 | https://30.agendac"
+      "chars": 6630,
+      "preview": "[RSS · 20 items] Sami Dahou | Fri, 01 Jan 2027 | https://30.agendaculturel.fr/exposition/uzes/sami-d"
     },
     {
       "name": "Agenda Culturel 13 Marseille",
       "url": "https://13.agendaculturel.fr/",
       "method": "RSS",
       "items": 20,
-      "chars": 6433,
-      "preview": "[RSS · 20 items] A Very Molotov New Year | Thu, 31 Dec 2026 | https://13.agendaculturel.fr/concert/m"
+      "chars": 6714,
+      "preview": "[RSS · 20 items] La crèche traditionnelle provençale | Fri, 01 Jan 2027 | https://13.agendaculturel."
     },
     {
       "name": "Montpellier Events",
@@ -59,10 +59,10 @@
     {
       "name": "IciSète",
       "url": "https://icisete.fr/",
-      "method": "RSS",
-      "items": 5,
-      "chars": 1964,
-      "preview": "[RSS · 5 items] Bus à Sète : derniers départs le 31 décembre, aucun service le 1er janvier | Wed, 30"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "EscapadesLR Hérault",
@@ -155,10 +155,10 @@
     {
       "name": "Théâtre de Nîmes",
       "url": "https://theatredenimes.com/programme/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 2993,
-      "preview": "[RSS · 10 items] Dimitri Chamblas & Boris Charmatz | Thu, 04 Jun 2026 | https://theatredenimes.com/s"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     },
     {
       "name": "Le Silo Marseille",
@@ -171,10 +171,10 @@
     {
       "name": "Le Dôme Marseille",
       "url": "https://dome.marseille.fr/programmation",
-      "method": "texte",
+      "method": "erreur",
       "items": 0,
-      "chars": 243,
-      "preview": "PROCHAINEMENT | Le Dôme de Marseille - Ville de Marseille Aller au contenu principal MONTE-CRISTO (A"
+      "chars": 19,
+      "preview": "[Timeout après 10s]"
     },
     {
       "name": "La Friche Belle de Mai",
@@ -221,7 +221,7 @@
       "url": "https://www.jds.fr/nimes/agenda/humour-comedie-22_B",
       "method": "JSON-LD",
       "items": 25,
-      "chars": 8094,
+      "chars": 8071,
       "preview": "[JSON-LD · 25 événements] Anthony Joubert - le Diner de Cons | 2027-01-17 | Vergeze Espace, Vergèze "
     },
     {
@@ -286,7 +286,7 @@
       "method": "texte",
       "items": 0,
       "chars": 12000,
-      "preview": "Soirées Salsa du département 34 (Hérault) - décembre 2026 - Liste Salsa d'Olivier Soirées salsa dans"
+      "preview": "Soirées Salsa du département 34 (Hérault) - janvier 2027 - Liste Salsa d'Olivier Je te souhaite une "
     },
     {
       "name": "Toutlemondedanse Montpellier",
@@ -357,7 +357,7 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0702.html",
       "method": "texte",
       "items": 0,
-      "chars": 5627,
+      "chars": 5967,
       "preview": "Cinéma Pathé Montpellier Odysseum - IMAX à Montpellier (34000 ) - Achat ticket cinéma disponible - A"
     },
     {
@@ -365,27 +365,27 @@
       "url": "https://www.allocine.fr/seance/salle_gen_csalle=W4980.html",
       "method": "texte",
       "items": 0,
-      "chars": 3590,
+      "chars": 3930,
       "preview": "Cinéma Mégarama Saint Gely à Saint-Gély-du-Fesc (34980 ) - Achat ticket cinéma disponible - AlloCiné"
     },
     {
       "name": "Arènes de Béziers Feria 2026",
       "url": "https://www.arenes-beziers.com/ferias-2026/",
-      "method": "RSS",
-      "items": 10,
-      "chars": 2059,
-      "preview": "[RSS · 10 items] TENDIDO JEUNE – TOUTE LA TEMPORADA POUR 60€ SEULEMENT ! | Tue, 15 Dec 2026 | https:"
+      "method": "texte",
+      "items": 0,
+      "chars": 98,
+      "preview": "Un instant, s'il vous plaÃ®tâ¦ Votre demande est en cours de vÃ©rification, veuillez patienterâ¦"
     }
   ],
   "totals": {
     "sources_total": 47,
     "sources_skip": 0,
-    "sources_rss": 14,
+    "sources_rss": 11,
     "sources_jsonld": 5,
-    "sources_text": 26,
-    "sources_erreur": 2,
-    "total_items_structured": 223,
-    "total_chars": 168106
+    "sources_text": 28,
+    "sources_erreur": 3,
+    "total_items_structured": 198,
+    "total_chars": 161457
   },
-  "timestamp": "2026-12-31T13:51:53Z"
+  "timestamp": "2027-01-01T14:28:17Z"
 }
